@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- launchd job: run the snapshot every day at 10:00 local time.
+     Install:  cp scripts/kz.inf304.snapshot.plist ~/Library/LaunchAgents/ &&
+               launchctl load ~/Library/LaunchAgents/kz.inf304.snapshot.plist
+     If the Mac is asleep at 10:00, launchd runs the job when it wakes up. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>kz.inf304.snapshot</string>
+  <key>ProgramArguments</key>
+  <array><string>/Users/daniyar/Documents/INF304_FINAL_PROJECT/scripts/daily_snapshot.sh</string></array>
+  <key>StartCalendarInterval</key>
+  <dict><key>Hour</key><integer>10</integer><key>Minute</key><integer>0</integer></dict>
+  <key>StandardErrorPath</key><string>/Users/daniyar/Documents/INF304_FINAL_PROJECT/logs/launchd_err.log</string>
+</dict>
+</plist>

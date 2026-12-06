@@ -1,0 +1,21 @@
+{
+  "_note": "TEST FIXTURE ONLY - hand-written to mimic the shape of a videos.list response. Never used as project data.",
+  "kind": "youtube#videoListResponse",
+  "items": [
+    {"id": "TESTvid0001",
+     "snippet": {"publishedAt": "2026-05-01T14:30:00Z", "channelId": "UCtestchannel000000000001",
+                 "title": "Жаңа ән: Қазақстан туралы", "description": "Тікелей эфир https://example.com",
+                 "channelTitle": "Test Channel", "categoryId": "10", "liveBroadcastContent": "none",
+                 "defaultAudioLanguage": "kk", "tags": ["ән", "қазақша"]},
+     "contentDetails": {"duration": "PT3M45S", "definition": "hd", "caption": "false"},
+     "statistics": {"viewCount": "15234", "likeCount": "812", "commentCount": "45"},
+     "player": {"embedHtml": "<iframe></iframe>", "embedHeight": "405", "embedWidth": "720"}},
+    {"id": "TESTvid0002",
+     "snippet": {"publishedAt": "2026-06-10T08:00:00Z", "channelId": "UCtestchannel000000000001",
+                 "title": "Новости Казахстана: что произошло за неделю", "description": "",
+                 "channelTitle": "Test Channel", "categoryId": "25", "liveBroadcastContent": "none"},
+     "contentDetails": {"duration": "PT45S"},
+     "statistics": {"viewCount": "980"},
+     "player": {"embedHeight": "720", "embedWidth": "405"}}
+  ]
+}
