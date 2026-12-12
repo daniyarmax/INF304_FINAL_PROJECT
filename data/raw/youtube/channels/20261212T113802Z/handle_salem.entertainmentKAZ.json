@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@salem.entertainmentKAZ"
+    },
+    "requested_at": "2026-12-12T11:38:20Z",
+    "run_id": "20261212T113802Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "EfXbmWDvkGXKLHcba2CcDcNi4Xo",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "E_gb8KEfMu_645Mfk7yhp4WJr_w",
+        "id": "UCWFzKtHroFDAZNuVcJqQy_g",
+        "snippet": {
+          "title": "Sәlem Entertainment",
+          "description": "",
+          "customUrl": "@salem.entertainmentkaz",
+          "publishedAt": "2018-04-10T05:28:57Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/Hi9WlQNmncySHtOiLui03jrB9JlHUMV99wB2rdZ5m4oTmnmqr07V7kFRoL2Vsp7zqtZOkBHejcE=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/Hi9WlQNmncySHtOiLui03jrB9JlHUMV99wB2rdZ5m4oTmnmqr07V7kFRoL2Vsp7zqtZOkBHejcE=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/Hi9WlQNmncySHtOiLui03jrB9JlHUMV99wB2rdZ5m4oTmnmqr07V7kFRoL2Vsp7zqtZOkBHejcE=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "Sәlem Entertainment",
+            "description": ""
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUWFzKtHroFDAZNuVcJqQy_g"
+          }
+        },
+        "statistics": {
+          "viewCount": "49116558",
+          "subscriberCount": "328000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "192"
+        }
+      }
+    ]
+  }
+}

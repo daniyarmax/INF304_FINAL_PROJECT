@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@neangimee"
+    },
+    "requested_at": "2026-12-12T11:38:12Z",
+    "run_id": "20261212T113802Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "IIOaglXmiSQWD3O292E5MBrrfbk",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "KqOEGYFVGv5V_kgu9cvU-XWj1os",
+        "id": "UCy03Ozo0n5tSJtOAj4W-eFg",
+        "snippet": {
+          "title": "NeAngime",
+          "description": "",
+          "customUrl": "@neangimee",
+          "publishedAt": "2025-11-13T07:55:41.507028Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/Tw1ZW4V3hLmnk7k6y97y-Bj67HRm-I05wylticWA1hcoAbFWe5wq5IiY-iSoDWQ2-9C0cFD3=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/Tw1ZW4V3hLmnk7k6y97y-Bj67HRm-I05wylticWA1hcoAbFWe5wq5IiY-iSoDWQ2-9C0cFD3=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/Tw1ZW4V3hLmnk7k6y97y-Bj67HRm-I05wylticWA1hcoAbFWe5wq5IiY-iSoDWQ2-9C0cFD3=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "NeAngime",
+            "description": ""
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUy03Ozo0n5tSJtOAj4W-eFg"
+          }
+        },
+        "statistics": {
+          "viewCount": "19993673",
+          "subscriberCount": "72200",
+          "hiddenSubscriberCount": false,
+          "videoCount": "24"
+        }
+      }
+    ]
+  }
+}

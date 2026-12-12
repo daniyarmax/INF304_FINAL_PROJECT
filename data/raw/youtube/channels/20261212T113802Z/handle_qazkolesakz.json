@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@qazkolesakz"
+    },
+    "requested_at": "2026-12-12T11:38:17Z",
+    "run_id": "20261212T113802Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "bAhZORHCA5-k2HVEyGylyYQlWCs",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "1dGanrDIOOTQHZNProKrjq68FOM",
+        "id": "UCJG3_jj2SDX8Yl7d1smmRjA",
+        "snippet": {
+          "title": "QAZ Kolesa KZ",
+          "description": "QAZ Kolesa KZ - көліктер жайлы ең пайдалы әрі қызықты арна! \n\nТест-драйв, жаңа көліктерге шолу және сүйікті көліктер туралы жаңалықтарды біздің арнамыздан көре аласыздар. \n\nАвто әлемінде алаяқтықтан қалай сақ болу керек? Жол ережесін бұзбау үшін не істеу қажет? Авто нарықтағы тың ақпаратты қалай өткізіп алмауға болады? Біздің арнаға жазылыңыз!",
+          "customUrl": "@qazkolesakz",
+          "publishedAt": "2018-08-01T08:16:54Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/iyAsSbwz-Lm2Ql8dNBNuOt1PXiHPRJHADt0az6HyzxTLsoUv55WCZoaQnmi0QPpJtBUaCAmVh3E=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/iyAsSbwz-Lm2Ql8dNBNuOt1PXiHPRJHADt0az6HyzxTLsoUv55WCZoaQnmi0QPpJtBUaCAmVh3E=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/iyAsSbwz-Lm2Ql8dNBNuOt1PXiHPRJHADt0az6HyzxTLsoUv55WCZoaQnmi0QPpJtBUaCAmVh3E=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "QAZ Kolesa KZ",
+            "description": "QAZ Kolesa KZ - көліктер жайлы ең пайдалы әрі қызықты арна! \n\nТест-драйв, жаңа көліктерге шолу және сүйікті көліктер туралы жаңалықтарды біздің арнамыздан көре аласыздар. \n\nАвто әлемінде алаяқтықтан қалай сақ болу керек? Жол ережесін бұзбау үшін не істеу қажет? Авто нарықтағы тың ақпаратты қалай өткізіп алмауға болады? Біздің арнаға жазылыңыз!"
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUJG3_jj2SDX8Yl7d1smmRjA"
+          }
+        },
+        "statistics": {
+          "viewCount": "87774537",
+          "subscriberCount": "645000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "506"
+        }
+      }
+    ]
+  }
+}

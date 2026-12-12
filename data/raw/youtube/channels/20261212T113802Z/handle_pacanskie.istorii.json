@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@pacanskie.istorii"
+    },
+    "requested_at": "2026-12-12T11:38:24Z",
+    "run_id": "20261212T113802Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "OCbO5TzYaBZt0uHHWl1uwDA8g1c",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "zeJI2lReWx-_OWjn9Ix4AS8YP3k",
+        "id": "UCy3iVGkgTXEIE3oprDr_lyw",
+        "snippet": {
+          "title": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "description": "С 16 октября смотрите новый сериал «Өкпе бауыр» на канале «Пацанские истории» 🔥🔥🔥\n\nПодписывайся на канал \"Пацанские Истории\" и смотри крутые сериалы  \"Черный двор\", \"1286\", \"5:32\" , \"Sheker\", \"Serjan Bratan\", \"Пацанские истории\", \"Игрок\", \"offside\". \n\nМы в Instagram: @pacanskie.istorii \n#СериалӨкпеБауыр #ӨкпеБауыр #Сериалыәқә, #СериалыSalemEntertainment\n",
+          "customUrl": "@pacanskie.istorii",
+          "publishedAt": "2018-05-24T09:50:16Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/YDEEKrL2ibRyOXeVrJxnxotuncdyY_ilfneTdV4uv_Y6_pOr21yYu6ZmxMI_xtOOd7rqqvBC=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/YDEEKrL2ibRyOXeVrJxnxotuncdyY_ilfneTdV4uv_Y6_pOr21yYu6ZmxMI_xtOOd7rqqvBC=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/YDEEKrL2ibRyOXeVrJxnxotuncdyY_ilfneTdV4uv_Y6_pOr21yYu6ZmxMI_xtOOd7rqqvBC=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+            "description": "С 16 октября смотрите новый сериал «Өкпе бауыр» на канале «Пацанские истории» 🔥🔥🔥\n\nПодписывайся на канал \"Пацанские Истории\" и смотри крутые сериалы  \"Черный двор\", \"1286\", \"5:32\" , \"Sheker\", \"Serjan Bratan\", \"Пацанские истории\", \"Игрок\", \"offside\". \n\nМы в Instagram: @pacanskie.istorii \n#СериалӨкпеБауыр #ӨкпеБауыр #Сериалыәқә, #СериалыSalemEntertainment\n"
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUy3iVGkgTXEIE3oprDr_lyw"
+          }
+        },
+        "statistics": {
+          "viewCount": "172798480",
+          "subscriberCount": "2430000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "658"
+        }
+      }
+    ]
+  }
+}

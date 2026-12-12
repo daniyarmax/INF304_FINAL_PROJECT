@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@ABAIBOL"
+    },
+    "requested_at": "2026-12-12T11:38:18Z",
+    "run_id": "20261212T113802Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "YkxVN5YzJcYP4-62x4WDXS8gikE",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "QSRAZGdSf52T_t9GpNfmJSHaRWk",
+        "id": "UCo0gy045oQU5naOY64_5gpA",
+        "snippet": {
+          "title": "ABAIBOL",
+          "description": "Авторлық ресми ютуб-арнама қош келдіңіздер! Бұл арнада, ең бастысы маған қызықты тақырыптар жайлы контент жасаймын. Қазақстанда, сонымен қатар әлемде болған оқиғалар жайлы детективті деректі фильмдер. Әрине, менің контентім сіздердің де көңілдеріңізден шығады деп үміттенемін. Арнама жазылыңыздар! Ұнаса, достарыңызға таратыңыздар!\n\nСұрақтар, жарнама мен ұсыныстар бойынша/По вопросам сотрудничества, рекламы: abaibolkz@gmail.com\n",
+          "customUrl": "@abaibol",
+          "publishedAt": "2014-06-24T16:30:54Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/naZ5JOKuQIJg9PnolBT8I2a8PTMlwyVdgG_FVX9eg06Da8u9VHeCcE1eouhTwH04LSUvcEaXpg=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/naZ5JOKuQIJg9PnolBT8I2a8PTMlwyVdgG_FVX9eg06Da8u9VHeCcE1eouhTwH04LSUvcEaXpg=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/naZ5JOKuQIJg9PnolBT8I2a8PTMlwyVdgG_FVX9eg06Da8u9VHeCcE1eouhTwH04LSUvcEaXpg=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "ABAIBOL",
+            "description": "Авторлық ресми ютуб-арнама қош келдіңіздер! Бұл арнада, ең бастысы маған қызықты тақырыптар жайлы контент жасаймын. Қазақстанда, сонымен қатар әлемде болған оқиғалар жайлы детективті деректі фильмдер. Әрине, менің контентім сіздердің де көңілдеріңізден шығады деп үміттенемін. Арнама жазылыңыздар! Ұнаса, достарыңызға таратыңыздар!\n\nСұрақтар, жарнама мен ұсыныстар бойынша/По вопросам сотрудничества, рекламы: abaibolkz@gmail.com\n"
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUo0gy045oQU5naOY64_5gpA"
+          }
+        },
+        "statistics": {
+          "viewCount": "76427003",
+          "subscriberCount": "397000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "234"
+        }
+      }
+    ]
+  }
+}

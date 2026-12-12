@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@maratoralgazin"
+    },
+    "requested_at": "2026-12-12T11:38:16Z",
+    "run_id": "20261212T113802Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "uBNcBNHQpaU-rc-GeDcH2ldW9fE",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "QJZFWPYPxCf_idOzN42Ugo-JBCc",
+        "id": "UCY3tVpFJ_MKcts8_kO-qWwg",
+        "snippet": {
+          "title": "Marat Oralgazin",
+          "description": "+7 (707) 258-72-92 Бауыржан\nСотрудничество, мероприятия, концерты.",
+          "customUrl": "@maratoralgazin",
+          "publishedAt": "2011-09-03T19:50:13Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/M_fKHEmRGyU_ri3YsDymxUiciZCoRoTzIR0lNe9ZLqrM2jvoOr_NcUAMG0_gAvFVKwyENfMz=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/M_fKHEmRGyU_ri3YsDymxUiciZCoRoTzIR0lNe9ZLqrM2jvoOr_NcUAMG0_gAvFVKwyENfMz=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/M_fKHEmRGyU_ri3YsDymxUiciZCoRoTzIR0lNe9ZLqrM2jvoOr_NcUAMG0_gAvFVKwyENfMz=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "Marat Oralgazin",
+            "description": "+7 (707) 258-72-92 Бауыржан\nСотрудничество, мероприятия, концерты."
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUY3tVpFJ_MKcts8_kO-qWwg"
+          }
+        },
+        "statistics": {
+          "viewCount": "886585986",
+          "subscriberCount": "2640000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "1471"
+        }
+      }
+    ]
+  }
+}

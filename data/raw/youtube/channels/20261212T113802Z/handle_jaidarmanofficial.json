@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@jaidarmanofficial"
+    },
+    "requested_at": "2026-12-12T11:38:07Z",
+    "run_id": "20261212T113802Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "GdcKaQu3P6-J1rVe4-aLgbF8HmI",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "EHjQgeH-_9CQFEWqJOEvMq-tyXs",
+        "id": "UCPKHYUnHg3cQoy9tDc54C9A",
+        "snippet": {
+          "title": "Jaidarman OFFICIAL / JCI",
+          "description": "«Jaidarman» - көңілді тапқырлар өнер көрсететін танымал жастар қозғалысы. Бар жанарды жаулаған Жайдарман  жобасы әзіл-оспақты қолдана отырып, қоғамның дамуындағы мәселелерді ашуға, ұлттық дәстүр мен мәдени құндылықтарды сақтауға, дамытуға шақырады. \n\nБас серіктес: @freedom_superapp \n\nЖарнама бойынша:  87082286103  Zhanasil Bolatbek\n\n\n©️ Jaidarman БАРЛЫҚ ҚҰҚЫҚТАРЫ ҚОРҒАЛҒАН.\n\n#Жайдарман #Jaidarman #ЕсенЕлеукен \n",
+          "customUrl": "@jaidarmanofficial",
+          "publishedAt": "2013-09-19T07:21:30Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/-VRh3nClmPKwtq2fswkcOnQmXXMBaW204HjU9pQdbO5FjOFfWtc7tkI6LZJRjgUoRGrewSZTMsY=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/-VRh3nClmPKwtq2fswkcOnQmXXMBaW204HjU9pQdbO5FjOFfWtc7tkI6LZJRjgUoRGrewSZTMsY=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/-VRh3nClmPKwtq2fswkcOnQmXXMBaW204HjU9pQdbO5FjOFfWtc7tkI6LZJRjgUoRGrewSZTMsY=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "Jaidarman OFFICIAL / JCI",
+            "description": "«Jaidarman» - көңілді тапқырлар өнер көрсететін танымал жастар қозғалысы. Бар жанарды жаулаған Жайдарман  жобасы әзіл-оспақты қолдана отырып, қоғамның дамуындағы мәселелерді ашуға, ұлттық дәстүр мен мәдени құндылықтарды сақтауға, дамытуға шақырады. \n\nБас серіктес: @freedom_superapp \n\nЖарнама бойынша:  87082286103  Zhanasil Bolatbek\n\n\n©️ Jaidarman БАРЛЫҚ ҚҰҚЫҚТАРЫ ҚОРҒАЛҒАН.\n\n#Жайдарман #Jaidarman #ЕсенЕлеукен \n"
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUPKHYUnHg3cQoy9tDc54C9A"
+          }
+        },
+        "statistics": {
+          "viewCount": "488731242",
+          "subscriberCount": "1110000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "3018"
+        }
+      }
+    ]
+  }
+}

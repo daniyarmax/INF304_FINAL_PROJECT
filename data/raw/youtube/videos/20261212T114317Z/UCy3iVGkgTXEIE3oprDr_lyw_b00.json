@@ -1,0 +1,2093 @@
+{
+  "_request": {
+    "endpoint": "videos",
+    "params": {
+      "part": "snippet,contentDetails,statistics,player",
+      "id": "15NdjtFMXaE,3-DxYrbHOs8,6SJaVqIrEzg,BbzC2U0jkwU,Djya63KjoeE,GPWVZckWtxo,HUszYKyg0ZA,Lwv1MUBwHr8,RxKsHun_nsc,UoS3P-1N5V8,W9zCamGjan4,Ydt6UlRJnNs,b4XGFi1DPtk,b76whS5--G8,bh7F7Vokrcw,fcVXsTtMb5Q,kHt-cFpebqI,kwG62OCVK8k,lMXelSlxdQ8,loH8wcwXokU,mFNnkXspItY,mT5PxtwHJhg,n_Ltt3JUqoE,pJi0YuoM-vM,rAzOMenMQdk,wE3lALAHGCE,x3LcSgjMaA0,xy8GJ-V6CNw,yoE6enp4-Vo,yrlqNY2_HfI",
+      "maxHeight": 720,
+      "maxResults": 50
+    },
+    "requested_at": "2026-12-12T11:44:56Z",
+    "run_id": "20261212T114317Z"
+  },
+  "response": {
+    "kind": "youtube#videoListResponse",
+    "etag": "3KsekWgjlvAcMrEIUHse2_fF40E",
+    "items": [
+      {
+        "kind": "youtube#video",
+        "etag": "F145GfMpT76g-_j5v4oideJwUhU",
+        "id": "15NdjtFMXaE",
+        "snippet": {
+          "publishedAt": "2026-09-19T13:06:31Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "Смотрите полную серию на канале @pacanskie.istorii",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/15NdjtFMXaE/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/15NdjtFMXaE/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/15NdjtFMXaE/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/15NdjtFMXaE/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/15NdjtFMXaE/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Смотрите полную серию на канале @pacanskie.istorii",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT1M16S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "30397",
+          "likeCount": "811",
+          "favoriteCount": "0",
+          "commentCount": "5"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/15NdjtFMXaE\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "9wl98i_1XRZofdgKwRMdIFne80k",
+        "id": "3-DxYrbHOs8",
+        "snippet": {
+          "publishedAt": "2026-10-11T13:41:24Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "@pacanskie.istorii каналынан сериалдың толық нұсқасын көріңіз",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/3-DxYrbHOs8/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/3-DxYrbHOs8/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/3-DxYrbHOs8/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/3-DxYrbHOs8/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/3-DxYrbHOs8/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "kk",
+          "localized": {
+            "title": "@pacanskie.istorii каналынан сериалдың толық нұсқасын көріңіз",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT1M12S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "1152",
+          "likeCount": "17",
+          "favoriteCount": "0",
+          "commentCount": "0"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/3-DxYrbHOs8\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "h-w81OJaoVj-ClrinI2SL0-ffEI",
+        "id": "6SJaVqIrEzg",
+        "snippet": {
+          "publishedAt": "2026-01-11T13:00:21Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "С 12 марта во всех кинотеатрах страны продолжение истории «Чёрного двора» 🎬 #черныйдвор #кино",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/6SJaVqIrEzg/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/6SJaVqIrEzg/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/6SJaVqIrEzg/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/6SJaVqIrEzg/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/6SJaVqIrEzg/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "С 12 марта во всех кинотеатрах страны продолжение истории «Чёрного двора» 🎬 #черныйдвор #кино",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT52S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "19545",
+          "likeCount": "289",
+          "favoriteCount": "0",
+          "commentCount": "10"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/6SJaVqIrEzg\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "Bz0mCpGnnHxPCNc_59Zx-xBKrAs",
+        "id": "BbzC2U0jkwU",
+        "snippet": {
+          "publishedAt": "2026-01-20T15:15:01Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "С 12 марта во всех кинотеатрах страны - «Черный двор» ♣️ #черныйдвор #кино",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/BbzC2U0jkwU/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/BbzC2U0jkwU/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/BbzC2U0jkwU/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/BbzC2U0jkwU/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/BbzC2U0jkwU/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "С 12 марта во всех кинотеатрах страны - «Черный двор» ♣️ #черныйдвор #кино",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT45S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "20149",
+          "likeCount": "427",
+          "favoriteCount": "0",
+          "commentCount": "26"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/BbzC2U0jkwU\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "ZOrKgain5Mpx-W47QqNHdt5js-I",
+        "id": "Djya63KjoeE",
+        "snippet": {
+          "publishedAt": "2026-10-14T12:05:14Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "@pacanskie.istorii каналынан сериалдың толық нұсқасын көріңіз",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Djya63KjoeE/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Djya63KjoeE/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Djya63KjoeE/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Djya63KjoeE/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Djya63KjoeE/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "kk",
+          "localized": {
+            "title": "@pacanskie.istorii каналынан сериалдың толық нұсқасын көріңіз",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT33S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "1587",
+          "likeCount": "19",
+          "favoriteCount": "0",
+          "commentCount": "0"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/Djya63KjoeE\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "6ay4mtfTuBDCzcm1LzINsibLpDw",
+        "id": "GPWVZckWtxo",
+        "snippet": {
+          "publishedAt": "2026-06-07T15:45:19Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "Смотрите 2 сезона сериала «Черный двор» на Кинопоиске 🎞️ #черныйдвор #черныйдворпобег",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/GPWVZckWtxo/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/GPWVZckWtxo/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/GPWVZckWtxo/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/GPWVZckWtxo/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/GPWVZckWtxo/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Смотрите 2 сезона сериала «Черный двор» на Кинопоиске 🎞️ #черныйдвор #черныйдворпобег",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT17S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "122679",
+          "likeCount": "1218",
+          "favoriteCount": "0",
+          "commentCount": "23"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/GPWVZckWtxo\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "B5SM7Kr4vIn2YilPC_PSpBza_OA",
+        "id": "HUszYKyg0ZA",
+        "snippet": {
+          "publishedAt": "2026-09-07T17:10:08Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "Смотрите полную серию на канале @pacanskie.istorii",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/HUszYKyg0ZA/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/HUszYKyg0ZA/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/HUszYKyg0ZA/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/HUszYKyg0ZA/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/HUszYKyg0ZA/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Смотрите полную серию на канале @pacanskie.istorii",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT46S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "603947",
+          "likeCount": "8280",
+          "favoriteCount": "0",
+          "commentCount": "66"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/HUszYKyg0ZA\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "g__nds_3ZvTwqK4h8cIl5bFpaiQ",
+        "id": "Lwv1MUBwHr8",
+        "snippet": {
+          "publishedAt": "2026-03-12T15:16:02Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "Альбом «Черный Двор» на всех музыкальных площадках 🎧🎵| #черныйдворвкино",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Lwv1MUBwHr8/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Lwv1MUBwHr8/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Lwv1MUBwHr8/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Lwv1MUBwHr8/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Lwv1MUBwHr8/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Альбом «Черный Двор» на всех музыкальных площадках 🎧🎵| #черныйдворвкино",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT34S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "4082",
+          "likeCount": "56",
+          "favoriteCount": "0",
+          "commentCount": "1"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/Lwv1MUBwHr8\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "k-3At9RGdq8atOzqSSrPh2A9g9I",
+        "id": "RxKsHun_nsc",
+        "snippet": {
+          "publishedAt": "2026-09-12T15:08:11Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "Смотрите полную серию на канале @pacanskie.istorii",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/RxKsHun_nsc/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/RxKsHun_nsc/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/RxKsHun_nsc/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/RxKsHun_nsc/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/RxKsHun_nsc/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Смотрите полную серию на канале @pacanskie.istorii",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT54S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "32910",
+          "likeCount": "1032",
+          "favoriteCount": "0",
+          "commentCount": "8"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/RxKsHun_nsc\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "ciZuadQY2fViZNysCoIc_-QMIWw",
+        "id": "UoS3P-1N5V8",
+        "snippet": {
+          "publishedAt": "2026-04-20T14:13:00Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "С 23 апреля во всех кинотеатрах России - «Черный Двор в кино» | #черныйдворвкино #черныйдвор",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/UoS3P-1N5V8/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/UoS3P-1N5V8/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/UoS3P-1N5V8/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/UoS3P-1N5V8/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/UoS3P-1N5V8/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "С 23 апреля во всех кинотеатрах России - «Черный Двор в кино» | #черныйдворвкино #черныйдвор",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT44S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "13291",
+          "likeCount": "268",
+          "favoriteCount": "0",
+          "commentCount": "7"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/UoS3P-1N5V8\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "6ZJKIVzQgujKZjUAzhbG4efkEGQ",
+        "id": "W9zCamGjan4",
+        "snippet": {
+          "publishedAt": "2026-01-30T13:30:00Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "С 12 марта во всех кинотеатрах страны - «Черный двор» ♣️ | #черныйдвор #кино #salementertainment",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/W9zCamGjan4/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/W9zCamGjan4/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/W9zCamGjan4/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/W9zCamGjan4/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/W9zCamGjan4/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "С 12 марта во всех кинотеатрах страны - «Черный двор» ♣️ | #черныйдвор #кино #salementertainment",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT42S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "36937",
+          "likeCount": "976",
+          "favoriteCount": "0",
+          "commentCount": "14"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/W9zCamGjan4\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "Q-Adj9uJ7qc8Oowf4tdR78GmgK0",
+        "id": "Ydt6UlRJnNs",
+        "snippet": {
+          "publishedAt": "2026-04-29T13:55:04Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "Черный Двор уже в России! Успей посмотреть 🔥 #черныйдворвкино #черныйдвор",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Ydt6UlRJnNs/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Ydt6UlRJnNs/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Ydt6UlRJnNs/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Ydt6UlRJnNs/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Ydt6UlRJnNs/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Черный Двор уже в России! Успей посмотреть 🔥 #черныйдворвкино #черныйдвор",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT22S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "4522",
+          "likeCount": "41",
+          "favoriteCount": "0",
+          "commentCount": "2"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/Ydt6UlRJnNs\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "aPJ1JEEbd_mZ3vyGxY4kzLJDPtc",
+        "id": "b4XGFi1DPtk",
+        "snippet": {
+          "publishedAt": "2026-05-27T15:18:43Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "Смотри сериал «Черный двор. Побег» с 28 мая на Кинопоиске 🎞️ #черныйдвор #черныйдворпобег",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/b4XGFi1DPtk/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/b4XGFi1DPtk/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/b4XGFi1DPtk/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/b4XGFi1DPtk/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/b4XGFi1DPtk/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Смотри сериал «Черный двор. Побег» с 28 мая на Кинопоиске 🎞️ #черныйдвор #черныйдворпобег",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT21S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "13685",
+          "likeCount": "140",
+          "favoriteCount": "0",
+          "commentCount": "4"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/b4XGFi1DPtk\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "PMv-8Wxs2rbHhVcGb1PxKw5y3VA",
+        "id": "b76whS5--G8",
+        "snippet": {
+          "publishedAt": "2026-09-18T15:08:30Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "Смотрите полную серию на канале @pacanskie.istorii",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/b76whS5--G8/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/b76whS5--G8/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/b76whS5--G8/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/b76whS5--G8/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/b76whS5--G8/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Смотрите полную серию на канале @pacanskie.istorii",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT54S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "56810",
+          "likeCount": "1318",
+          "favoriteCount": "0",
+          "commentCount": "17"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/b76whS5--G8\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "bJysCxMkoze11TJIQTHBHJlHo-s",
+        "id": "bh7F7Vokrcw",
+        "snippet": {
+          "publishedAt": "2026-09-12T19:12:05Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "Смотрите полную серию на канале @pacanskie.istorii",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/bh7F7Vokrcw/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/bh7F7Vokrcw/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/bh7F7Vokrcw/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/bh7F7Vokrcw/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/bh7F7Vokrcw/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Смотрите полную серию на канале @pacanskie.istorii",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT27S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "71326",
+          "likeCount": "1186",
+          "favoriteCount": "0",
+          "commentCount": "6"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/bh7F7Vokrcw\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "oL-1wiNK1fYdzmMhjOyoQxgRT5g",
+        "id": "fcVXsTtMb5Q",
+        "snippet": {
+          "publishedAt": "2026-09-17T12:00:15Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "Щегол соску зацепил | 5-6 серия | Serjan Bratan | Сериал 2026",
+          "description": "Смотри все серии тут 👉 https://salementertainment.kz/serjanbratan_tvplus_2026\n\nАвторитетный Алматинский рэкетир, пролежав в коме 23 года, неожиданно приходит в сознание. К своему ужасу он осознает, что на дворе 2021 год, его дети выросли, сам он постарел, а мир изменился до неузнаваемости! \nТеперь ему надо адаптироваться к современной реальности и наладить отношения с семьей! \n\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬ \n90-е. Главный герой Сержан, местный уважаемый рэкетир, любящий муж и заботливый отец. Как и все рэкетиры того времени, пытается добиться большего и выжить в это не простое время. В один из дней, местный авторитет предлагает Сержану заниматься приватизацией. Сержан со своими пацанами решил отпраздновать такой значимый момент.А дальше смотрите сами! \n► Подпишись, чтобы не пропустить новые серии:  https://bit.ly/34O62MJ\n\n\nМы в Instagram   / serzhan.bratan  \n  / pacanskie.istorii  \n\nРежиссер: Алишер Утев \n  / the_alish_  \n\nИсполнительный продюсер: Магжанов Ади\n  / a.magzhanov  \nОператор-постановщик: Багдат Аргинов\n  / arginov_b  \nАвторы сценария: Алишер Утев, Сергей Литовченко\nhttps://instagram.com/serezhascript86...\nВторой режиссер: Азиза Мансур\nhttps://instagram.com/azizkin01?igshi...\nХудожник-постановщик: Арай Исаева\nhttps://instagram.com/_issaevaarai?ig...\nХудожник по костюмам: Айтолкын Рустенбекова\nhttps://instagram.com/rustenbekova?ig...\nХудожник по гриму: Шахида Мухатаева\nhttps://instagram.com/vousmeentendre?...\nКастинг директор: Мадияр Сарыбай\nhttps://instagram.com/madiyar_sarybai...\nРежиссер монтажа: Айбын Ислам\nhttps://instagram.com/aibynrm?igshid=...\nВ главных ролях:\nСержан – Дулыға Ақмолда\nhttps://instagram.com/dulyga_akmolda_...\nСержан молодой– Рүстем Жаныаманов\nhttps://instagram.com/zhanyamanov_rus...\nБула – Бейнұр Баймұхамбетов\nБула молодой – Мадияр Ұлдахан\nЖанар – Гульмира Жакилина\nhttps://instagram.com/zhakilina_gulmi...\nЖанар молодая – Айжан Джумабекова\nhttps://instagram.com/madiaruldakhan?...\nСалтанат – Жанель Сергазина\nhttps://instagram.com/zhanelsergazina...\nСалтанат маленькая – Асыл Ораз\nЕржан – Ербол Әлмұханов\nhttps://instagram.com/yerbolalmukhan?...\n\n\n#сержанбратан #SerjanBratan #АлишерУтев",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/fcVXsTtMb5Q/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/fcVXsTtMb5Q/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/fcVXsTtMb5Q/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/fcVXsTtMb5Q/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/fcVXsTtMb5Q/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "fhd": {
+              "url": "https://i.ytimg.com/vi/fcVXsTtMb5Q/fhddefault.jpg",
+              "width": 1920,
+              "height": 1080
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "tags": [
+            "сержан братан 1 серия",
+            "сержан братан",
+            "сержан братан 2 серия",
+            "сержан",
+            "пацанские истории",
+            "черный двор",
+            "казахские фильмы",
+            "казахские сериалы",
+            "сериал 2026",
+            "фильмы про 90",
+            "фильмы 2026",
+            "Serjan bratan",
+            "районы",
+            "рэкетир",
+            "бригада",
+            "черный двор 1 серия",
+            "сериалы про 90 е криминал русские",
+            "казакша кино",
+            "фильмы",
+            "сериал казакша"
+          ],
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Щегол соску зацепил | 5-6 серия | Serjan Bratan | Сериал 2026",
+            "description": "Смотри все серии тут 👉 https://salementertainment.kz/serjanbratan_tvplus_2026\n\nАвторитетный Алматинский рэкетир, пролежав в коме 23 года, неожиданно приходит в сознание. К своему ужасу он осознает, что на дворе 2021 год, его дети выросли, сам он постарел, а мир изменился до неузнаваемости! \nТеперь ему надо адаптироваться к современной реальности и наладить отношения с семьей! \n\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬ \n90-е. Главный герой Сержан, местный уважаемый рэкетир, любящий муж и заботливый отец. Как и все рэкетиры того времени, пытается добиться большего и выжить в это не простое время. В один из дней, местный авторитет предлагает Сержану заниматься приватизацией. Сержан со своими пацанами решил отпраздновать такой значимый момент.А дальше смотрите сами! \n► Подпишись, чтобы не пропустить новые серии:  https://bit.ly/34O62MJ\n\n\nМы в Instagram   / serzhan.bratan  \n  / pacanskie.istorii  \n\nРежиссер: Алишер Утев \n  / the_alish_  \n\nИсполнительный продюсер: Магжанов Ади\n  / a.magzhanov  \nОператор-постановщик: Багдат Аргинов\n  / arginov_b  \nАвторы сценария: Алишер Утев, Сергей Литовченко\nhttps://instagram.com/serezhascript86...\nВторой режиссер: Азиза Мансур\nhttps://instagram.com/azizkin01?igshi...\nХудожник-постановщик: Арай Исаева\nhttps://instagram.com/_issaevaarai?ig...\nХудожник по костюмам: Айтолкын Рустенбекова\nhttps://instagram.com/rustenbekova?ig...\nХудожник по гриму: Шахида Мухатаева\nhttps://instagram.com/vousmeentendre?...\nКастинг директор: Мадияр Сарыбай\nhttps://instagram.com/madiyar_sarybai...\nРежиссер монтажа: Айбын Ислам\nhttps://instagram.com/aibynrm?igshid=...\nВ главных ролях:\nСержан – Дулыға Ақмолда\nhttps://instagram.com/dulyga_akmolda_...\nСержан молодой– Рүстем Жаныаманов\nhttps://instagram.com/zhanyamanov_rus...\nБула – Бейнұр Баймұхамбетов\nБула молодой – Мадияр Ұлдахан\nЖанар – Гульмира Жакилина\nhttps://instagram.com/zhakilina_gulmi...\nЖанар молодая – Айжан Джумабекова\nhttps://instagram.com/madiaruldakhan?...\nСалтанат – Жанель Сергазина\nhttps://instagram.com/zhanelsergazina...\nСалтанат маленькая – Асыл Ораз\nЕржан – Ербол Әлмұханов\nhttps://instagram.com/yerbolalmukhan?...\n\n\n#сержанбратан #SerjanBratan #АлишерУтев"
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT1H2M34S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "567323",
+          "likeCount": "2935",
+          "favoriteCount": "0",
+          "commentCount": "96"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"1695\" height=\"720\" src=\"https://www.youtube.com/embed/fcVXsTtMb5Q\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "1695"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "okyOnlyqGkV7Jsi3HKx10hUaXJw",
+        "id": "kHt-cFpebqI",
+        "snippet": {
+          "publishedAt": "2026-10-18T14:07:25Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "@pacanskie.istorii каналынан сериалдың толық нұсқасын көріңіз",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/kHt-cFpebqI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/kHt-cFpebqI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/kHt-cFpebqI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/kHt-cFpebqI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/kHt-cFpebqI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "kk",
+          "localized": {
+            "title": "@pacanskie.istorii каналынан сериалдың толық нұсқасын көріңіз",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT28S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "41845",
+          "likeCount": "442",
+          "favoriteCount": "0",
+          "commentCount": "10"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/kHt-cFpebqI\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "aj6zAQKjHIi1Xs4qYKN5aEPTLlI",
+        "id": "kwG62OCVK8k",
+        "snippet": {
+          "publishedAt": "2026-06-03T15:55:14Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "Смотрите «Черный двор. Побег» 30 дней бесплатно на Кинопоиске 🔥 #черныйдвор #черныйдворпобег",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/kwG62OCVK8k/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/kwG62OCVK8k/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/kwG62OCVK8k/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/kwG62OCVK8k/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/kwG62OCVK8k/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Смотрите «Черный двор. Побег» 30 дней бесплатно на Кинопоиске 🔥 #черныйдвор #черныйдворпобег",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT24S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "20963",
+          "likeCount": "319",
+          "favoriteCount": "0",
+          "commentCount": "14"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/kwG62OCVK8k\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "I99UdonbVqhG4iYpSdwM6CSHHeA",
+        "id": "lMXelSlxdQ8",
+        "snippet": {
+          "publishedAt": "2026-04-14T14:58:45Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "С 23 апреля в кинотеатрах России🔥 #черныйдвор #черныйдворакино",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/lMXelSlxdQ8/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/lMXelSlxdQ8/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/lMXelSlxdQ8/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/lMXelSlxdQ8/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/lMXelSlxdQ8/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "С 23 апреля в кинотеатрах России🔥 #черныйдвор #черныйдворакино",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT26S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "22510",
+          "likeCount": "396",
+          "favoriteCount": "0",
+          "commentCount": "25"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/lMXelSlxdQ8\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "1tYu7fx1RKa1fOt8qmhi8rWR-Hc",
+        "id": "loH8wcwXokU",
+        "snippet": {
+          "publishedAt": "2026-09-15T13:06:16Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "Смотрите полную серию на канале @pacanskie.istorii",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/loH8wcwXokU/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/loH8wcwXokU/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/loH8wcwXokU/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/loH8wcwXokU/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/loH8wcwXokU/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Смотрите полную серию на канале @pacanskie.istorii",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT37S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "100945",
+          "likeCount": "1322",
+          "favoriteCount": "0",
+          "commentCount": "13"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/loH8wcwXokU\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "_zsorFXXkpnpuUdHvPjgQhPBT3o",
+        "id": "mFNnkXspItY",
+        "snippet": {
+          "publishedAt": "2026-03-12T15:49:13Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "Любимый день Масяни это - СЕГОДНЯ 12 марта #черныйдворвкино",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/mFNnkXspItY/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/mFNnkXspItY/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/mFNnkXspItY/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/mFNnkXspItY/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/mFNnkXspItY/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Любимый день Масяни это - СЕГОДНЯ 12 марта #черныйдворвкино",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT16S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "23500",
+          "likeCount": "352",
+          "favoriteCount": "0",
+          "commentCount": "11"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/mFNnkXspItY\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "aJwJvi_16G5KEJW3m2TCgXAMtPg",
+        "id": "mT5PxtwHJhg",
+        "snippet": {
+          "publishedAt": "2026-09-08T14:35:47Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "Смотрите полную серию на канале @pacanskie.istorii",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/mT5PxtwHJhg/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/mT5PxtwHJhg/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/mT5PxtwHJhg/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/mT5PxtwHJhg/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/mT5PxtwHJhg/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Смотрите полную серию на канале @pacanskie.istorii",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT1M29S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "73723",
+          "likeCount": "1957",
+          "favoriteCount": "0",
+          "commentCount": "19"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/mT5PxtwHJhg\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "8qrs5u7ON9lz_CsmyfTfhcEMDEo",
+        "id": "n_Ltt3JUqoE",
+        "snippet": {
+          "publishedAt": "2026-10-12T16:09:17Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "@pacanskie.istorii каналынан сериалдың толық нұсқасын көріңіз",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/n_Ltt3JUqoE/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/n_Ltt3JUqoE/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/n_Ltt3JUqoE/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/n_Ltt3JUqoE/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/n_Ltt3JUqoE/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "kk",
+          "localized": {
+            "title": "@pacanskie.istorii каналынан сериалдың толық нұсқасын көріңіз",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT36S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "34658",
+          "likeCount": "375",
+          "favoriteCount": "0",
+          "commentCount": "0"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/n_Ltt3JUqoE\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "5Sul2_qXV0mfb7pJ-nEsuLAZ6yw",
+        "id": "pJi0YuoM-vM",
+        "snippet": {
+          "publishedAt": "2026-01-29T09:44:49Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "«ЧД Show» первый выпуск уже на канале «Пацанские истории» 🍿#черныйдворвкино #salementertainment",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/pJi0YuoM-vM/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/pJi0YuoM-vM/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/pJi0YuoM-vM/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/pJi0YuoM-vM/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/pJi0YuoM-vM/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "«ЧД Show» первый выпуск уже на канале «Пацанские истории» 🍿#черныйдворвкино #salementertainment",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT1M30S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "13829",
+          "likeCount": "269",
+          "favoriteCount": "0",
+          "commentCount": "2"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/pJi0YuoM-vM\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "4PXbHZ0kdnbIDFM28IADrsARyy8",
+        "id": "rAzOMenMQdk",
+        "snippet": {
+          "publishedAt": "2026-02-15T14:07:41Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "ЧЕРНЫЙ ДВОР В КИНО | Официальный трейлер | Фильм 2026",
+          "description": "Смотри сериал \"Черный двор. Побег\" на Кинопоиске 👉🏻 https://salementertainment.kz/chdpobeg_1kinopoisk\nСмотрите новые серии раньше всех на Кинопоиске - оформите подписку Яндекс Плюс и получите 14 дней бесплатно.\n\nВ «Черном Дворе» детство закончилось. Прошлое не отпускает тех, кто однажды поклялся быть вместе.\n_____________________________________________________\n\nГенеральные продюсеры: Куат Садыков, Асхат Табалдиев, Бахтияр Матянью, Игорь Цай, Рустем Омаров, Тимур Смагулов, Данияр Хатим\nАвтор идеи: Ростислав Ященко\nАвторы сценария: Равшан Шэхов, Шамиль Фаттахов\nРежиссер-постановщик: Данияр Болотбеков\nОператор-постановщик: Автандил Шаршанбек уулу\nХудожник-постановщик: Эмир Медербек уулу\nХудожник по костюмам: Айгерим Урматбекова\nХудожник по гриму: Елена Редько\nКреативные продюсеры: Данияр Болотбеков, Алтынбек Крыкбаев, Сахит Даулетбаев\nИсполнительный продюсер: Каныша Асанова\nКастинг-директор: Ригина Тё\nЗвукорежиссер: Вадим Тутаров\nРежиссер монтажа: Нурадил Жумалиев\nКомпозитор: Бакыт Кемелев\nДиректор Dakeshi street: Нуржан Амангали\nЛинейный продюсер Dakeshi street: Томирис Хатим\nДиректор департамента Маркетинга и Digital: Кира Амбросимова\nРуководитель производственного отдела: Сергей Голубев\nDigital-директор: Ксения Куценко\nDigital-продюсеры: Назерке Əскербек, Алина Азисова\nEvent менеджер: Əдемі Тлеутай\nКоммерческий директор: Ануар Акуов\nБренд-менеджер: Карим Кадырбаев\nРуководитель отдела статистики и аналитики: Александр Шеган \nSMM-специалисты: Дария Шафхат, Айдана Хамитова, Бақытгүл Тұрсынғалиева, Тимур Қабдылғазы\nИнженеры монтажа: Еркін Сагиндыков, Еркетай Жұман, Алматбек Амангельді\nДизайнер постера: Катерина Рошонок\nГрафические дизайнеры: Фариза Асет, Алия Баймуратова\nМоушн дизайнер: Асфандияр Аханов, Алмаз Исаев\n\nМы в Instagram: https://www.instagram.com/pacanskie.istorii/\nМы в Tiktok: https://www.tiktok.com/@pacanskiye_istorii\n\n#ЧерныйДвор #ЧерныйДворвкино #Фильмчерныйдвор",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/rAzOMenMQdk/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/rAzOMenMQdk/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/rAzOMenMQdk/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/rAzOMenMQdk/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/rAzOMenMQdk/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "tags": [
+            "казахское кино",
+            "пацанские истории",
+            "казахстанское кино",
+            "трейлер",
+            "новое кино",
+            "Айбар Салы",
+            "Рауан Ахмедов",
+            "Черный Двор в кино",
+            "Трейлер Черный Двор",
+            "Кино Черный Двор",
+            "Фильм Черный Двор",
+            "Черный Двор",
+            "Черный Двор 2 сезон",
+            "Дамир Амангельдин",
+            "Рузиль",
+            "Боб",
+            "Муха",
+            "Гарик",
+            "Масяня",
+            "Черный двор продолжение",
+            "Фильмы 2026",
+            "Кино 2026",
+            "Новинки 2026",
+            "возвращение черного двора",
+            "Рузиль Минекаев",
+            "слово пацана",
+            "Трейлер черный двор",
+            "Черный двор трейлер",
+            "Кино черный двор",
+            "Кино",
+            "Трейлер черный двор кино"
+          ],
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "ЧЕРНЫЙ ДВОР В КИНО | Официальный трейлер | Фильм 2026",
+            "description": "Смотри сериал \"Черный двор. Побег\" на Кинопоиске 👉🏻 https://salementertainment.kz/chdpobeg_1kinopoisk\nСмотрите новые серии раньше всех на Кинопоиске - оформите подписку Яндекс Плюс и получите 14 дней бесплатно.\n\nВ «Черном Дворе» детство закончилось. Прошлое не отпускает тех, кто однажды поклялся быть вместе.\n_____________________________________________________\n\nГенеральные продюсеры: Куат Садыков, Асхат Табалдиев, Бахтияр Матянью, Игорь Цай, Рустем Омаров, Тимур Смагулов, Данияр Хатим\nАвтор идеи: Ростислав Ященко\nАвторы сценария: Равшан Шэхов, Шамиль Фаттахов\nРежиссер-постановщик: Данияр Болотбеков\nОператор-постановщик: Автандил Шаршанбек уулу\nХудожник-постановщик: Эмир Медербек уулу\nХудожник по костюмам: Айгерим Урматбекова\nХудожник по гриму: Елена Редько\nКреативные продюсеры: Данияр Болотбеков, Алтынбек Крыкбаев, Сахит Даулетбаев\nИсполнительный продюсер: Каныша Асанова\nКастинг-директор: Ригина Тё\nЗвукорежиссер: Вадим Тутаров\nРежиссер монтажа: Нурадил Жумалиев\nКомпозитор: Бакыт Кемелев\nДиректор Dakeshi street: Нуржан Амангали\nЛинейный продюсер Dakeshi street: Томирис Хатим\nДиректор департамента Маркетинга и Digital: Кира Амбросимова\nРуководитель производственного отдела: Сергей Голубев\nDigital-директор: Ксения Куценко\nDigital-продюсеры: Назерке Əскербек, Алина Азисова\nEvent менеджер: Əдемі Тлеутай\nКоммерческий директор: Ануар Акуов\nБренд-менеджер: Карим Кадырбаев\nРуководитель отдела статистики и аналитики: Александр Шеган \nSMM-специалисты: Дария Шафхат, Айдана Хамитова, Бақытгүл Тұрсынғалиева, Тимур Қабдылғазы\nИнженеры монтажа: Еркін Сагиндыков, Еркетай Жұман, Алматбек Амангельді\nДизайнер постера: Катерина Рошонок\nГрафические дизайнеры: Фариза Асет, Алия Баймуратова\nМоушн дизайнер: Асфандияр Аханов, Алмаз Исаев\n\nМы в Instagram: https://www.instagram.com/pacanskie.istorii/\nМы в Tiktok: https://www.tiktok.com/@pacanskiye_istorii\n\n#ЧерныйДвор #ЧерныйДворвкино #Фильмчерныйдвор"
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT1M40S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "437440",
+          "likeCount": "2880",
+          "favoriteCount": "0",
+          "commentCount": "387"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"1719\" height=\"720\" src=\"https://www.youtube.com/embed/rAzOMenMQdk\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "1719"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "JVgI5-OgbvYBv1Kxw06i4XbOaXQ",
+        "id": "wE3lALAHGCE",
+        "snippet": {
+          "publishedAt": "2026-01-31T13:30:00Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "Вечное отношение жизни к Гарику ❤️‍🩹 Продолжение сериала с 12 марта в кинотеатрах 🎬 #черныйдвор",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/wE3lALAHGCE/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/wE3lALAHGCE/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/wE3lALAHGCE/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/wE3lALAHGCE/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/wE3lALAHGCE/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Вечное отношение жизни к Гарику ❤️‍🩹 Продолжение сериала с 12 марта в кинотеатрах 🎬 #черныйдвор",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT1M21S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "43169",
+          "likeCount": "914",
+          "favoriteCount": "0",
+          "commentCount": "37"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/wE3lALAHGCE\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "TP0By75K0BB5vf1Qgx_9BBz8PYU",
+        "id": "x3LcSgjMaA0",
+        "snippet": {
+          "publishedAt": "2026-10-12T18:11:34Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "@pacanskie.istorii каналынан сериалдың толық нұсқасын көріңіз",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/x3LcSgjMaA0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/x3LcSgjMaA0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/x3LcSgjMaA0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/x3LcSgjMaA0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/x3LcSgjMaA0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "kk",
+          "localized": {
+            "title": "@pacanskie.istorii каналынан сериалдың толық нұсқасын көріңіз",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT1M5S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "2119",
+          "likeCount": "40",
+          "favoriteCount": "0",
+          "commentCount": "0"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/x3LcSgjMaA0\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "OGu_sQ8p05wFe_zdshgb2i7RJu0",
+        "id": "xy8GJ-V6CNw",
+        "snippet": {
+          "publishedAt": "2026-10-15T16:09:23Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "@pacanskie.istorii каналынан сериалдың толық нұсқасын көріңіз",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/xy8GJ-V6CNw/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/xy8GJ-V6CNw/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/xy8GJ-V6CNw/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/xy8GJ-V6CNw/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/xy8GJ-V6CNw/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "kk",
+          "localized": {
+            "title": "@pacanskie.istorii каналынан сериалдың толық нұсқасын көріңіз",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT27S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "17297",
+          "likeCount": "239",
+          "favoriteCount": "0",
+          "commentCount": "4"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/xy8GJ-V6CNw\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "E_P0EPh7zc87XQQwVQhtuiUgXhg",
+        "id": "yoE6enp4-Vo",
+        "snippet": {
+          "publishedAt": "2026-01-30T13:00:00Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "Первый выпуск «ЧД Show» у нас на канале! С 12 марта во всех кинотеатрах страны- «Черный двор» ♣️",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/yoE6enp4-Vo/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/yoE6enp4-Vo/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/yoE6enp4-Vo/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/yoE6enp4-Vo/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/yoE6enp4-Vo/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Первый выпуск «ЧД Show» у нас на канале! С 12 марта во всех кинотеатрах страны- «Черный двор» ♣️",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT1M3S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "6265",
+          "likeCount": "82",
+          "favoriteCount": "0",
+          "commentCount": "7"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/yoE6enp4-Vo\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "vV1fVckwR09VaH1ipKMrt5UYaRQ",
+        "id": "yrlqNY2_HfI",
+        "snippet": {
+          "publishedAt": "2026-01-28T13:16:08Z",
+          "channelId": "UCy3iVGkgTXEIE3oprDr_lyw",
+          "title": "Смотри шоу с любимыми актерами «Черного двора» | #черныйдвор #чёрныйдворвкино #salementertainment",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/yrlqNY2_HfI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/yrlqNY2_HfI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/yrlqNY2_HfI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/yrlqNY2_HfI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/yrlqNY2_HfI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ПАЦАНСКИЕ ИСТОРИИ | Сериал ӨКПЕ БАУЫР",
+          "categoryId": "1",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Смотри шоу с любимыми актерами «Черного двора» | #черныйдвор #чёрныйдворвкино #salementertainment",
+            "description": ""
+          },
+          "defaultAudioLanguage": "kk"
+        },
+        "contentDetails": {
+          "duration": "PT27S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "5357",
+          "likeCount": "46",
+          "favoriteCount": "0",
+          "commentCount": "2"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/yrlqNY2_HfI\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      }
+    ],
+    "pageInfo": {
+      "totalResults": 30,
+      "resultsPerPage": 30
+    }
+  }
+}

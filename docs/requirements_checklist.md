@@ -5,7 +5,7 @@ Topic: **E1 — What makes a YouTube video popular in Kazakhstan?**
 
 Status legend: **DONE** (implemented and verified with evidence) · **IN PROGRESS** · **NOT STARTED** · **BLOCKED** (needs external input)
 
-_Last updated: 2026-11-08 (end of Phase 2)_
+_Last updated: 2026-12-12 (channel seed list pivoted to sport/comedy/podcast/show/series/politics; collection and cleaning run on real data)_
 
 ---
 
@@ -38,19 +38,19 @@ _Last updated: 2026-11-08 (end of Phase 2)_
 
 | # | Requirement | Where / how | Evidence | Status |
 |---|---|---|---|---|
-| C1 | Clean, commented code; functions for repeated steps; NumPy for ≥ 1 calculation | `src/`, `collection/`; NumPy in cleaning/features (log1p, percentiles) | Modules written; NumPy usage pending | IN PROGRESS |
+| C1 | Clean, commented code; functions for repeated steps; NumPy for ≥ 1 calculation | `src/`, `collection/`; NumPy in `src/cleaning.py` (`np.log1p`, `np.percentile`, `np.where`) | `src/cleaning.py` run on 610 real videos, 2026-12-12 | DONE |
 | C2 | ≥ 2 collection methods, raw data saved | see B5, B6 | — | IN PROGRESS |
-| C3 | Data dictionary (every column: meaning, type, unit, source) | `docs/data_dictionary.csv` | — | NOT STARTED (after real data) |
-| C4 | Cleaning: types, missing values, duplicates, text cleaning (string methods/regex), outliers, units | `src/cleaning.py` | — | NOT STARTED |
-| C5 | Table of changes with rows affected | `docs/cleaning_log.csv` | — | NOT STARTED |
-| C6 | ≥ 1 merge or concat of two sources | videos ⟵ holidays on publication date (Asia/Almaty); concat of snapshot runs | — | NOT STARTED |
-| C7 | One reshape (pivot, melt, stack or unstack) | snapshots long → wide (pivot) and melt for plotting | — | NOT STARTED |
-| C8 | ≥ 6 charts of different kinds, title/axis labels/units, one-sentence finding under each | `analysis.ipynb`, `reports/figures/` | — | NOT STARTED |
-| C9 | groupby with several functions; pivot table or crosstab; transform or apply | `analysis.ipynb` | — | NOT STARTED |
+| C3 | Data dictionary (every column: meaning, type, unit, source) | `docs/data_dictionary.csv`, built by `scripts/build_data_dictionary.py` | 65 columns documented across `videos_clean.csv`, `channels_clean.csv`, `holidays`, `categories`, 2026-12-12 | DONE |
+| C4 | Cleaning: types, missing values, duplicates, text cleaning (string methods/regex), outliers, units | `src/cleaning.py` | 610 videos / 24 channels cleaned 2026-12-12; see `docs/cleaning_log.csv` | DONE (first pass; will re-run as more data accumulates) |
+| C5 | Table of changes with rows affected | `docs/cleaning_log.csv` | 8 steps logged, 2026-12-12 | DONE |
+| C6 | ≥ 1 merge or concat of two sources | `src/wrangling.py`: `videos_clean` merged with `holidays` (Nager.Date + python-holidays) on `publish_date_local == date` | `data/clean/videos_with_holidays.csv`; 30/610 videos matched a holiday date, 2026-12-12 | DONE |
+| C7 | One reshape (pivot, melt, stack or unstack) | `src/wrangling.py`: `video_snapshots` pivoted long → wide (one `views_<date>` column per day) | `data/clean/snapshots_wide.csv`; 1 date column so far, grows daily with the snapshot cron | DONE (will gain columns as snapshots accumulate) |
+| C8 | ≥ 6 charts of different kinds, title/axis labels/units, one-sentence finding under each | `analysis.ipynb` Part 2 | 7 charts (histogram, bar, box, scatter, heatmap, pie, +1 bonus bar) on 610 real videos, saved to `reports/figures/`, 2026-12-12 | DONE |
+| C9 | groupby with several functions; pivot table or crosstab; transform or apply | `analysis.ipynb` Part 3 | groupby+agg, pivot_table, crosstab, transform (z-score), apply (outlier share) all run on real data, 2026-12-12 | DONE |
 | C10 | Time series: dates parsed, resample or rolling, trend/pattern by hour/day/month | daily snapshots + upload-hour/day patterns | Requires ≥ 14 days of snapshots | **BLOCKED** (API key, then 14–21 days) |
-| C11 | Regression model, train/test split, compared with baseline | DummyRegressor vs LinearRegression vs RandomForest, GroupShuffleSplit by channel | — | NOT STARTED |
+| C11 | Regression model, train/test split, compared with baseline | `analysis.ipynb` Part 5: DummyRegressor vs LinearRegression vs RandomForest, target `log1p(views)`, grouped by `channel_id` | Single `GroupShuffleSplit` shown to be unreliable (23 channels → negative R² for every model); 5-fold `GroupKFold` instead: random forest MAE≈1.43±0.13 / R²≈0.23±0.15 beats linear regression and the baseline on both mean and stability, 2026-12-12 | DONE |
 | C12 | Clear story: question, data, findings, answer | report + notebook | — | NOT STARTED |
-| C13 | Ethics & privacy: legal collection, personal data removed, limits | report section; descriptions scrubbed of e-mails/phones/URLs in cleaning | API key kept in `.env` (git-ignored); 1 s delay between requests; clear User-Agent | IN PROGRESS |
+| C13 | Ethics & privacy: legal collection, personal data removed, limits | report section; descriptions scrubbed of e-mails/phones/URLs in cleaning | `src/cleaning.py` redacted 98 e-mails, 31 phone numbers, 239 URLs across 239 of 610 descriptions, 2026-12-12 (`docs/cleaning_log.csv`); report section itself still to write | IN PROGRESS |
 
 ## D. Collection ethics rules
 
@@ -71,7 +71,7 @@ _Last updated: 2026-11-08 (end of Phase 2)_
 | E1 | `report.pdf` (10–15 pages + appendix) | `reports/report.pdf` | NOT STARTED |
 | E2 | `collection/` scripts | `collection/` | IN PROGRESS (written, offline-tested) |
 | E3 | `data/raw/` (as collected) and `data/clean/` | `data/raw/`, `data/clean/` | IN PROGRESS |
-| E4 | `analysis.ipynb` runs top-to-bottom without errors | `analysis.ipynb` (project root) | NOT STARTED |
+| E4 | `analysis.ipynb` runs top-to-bottom without errors | `analysis.ipynb` (project root) | IN PROGRESS (Parts 1-3, 5 run clean via `jupyter nbconvert --execute`, 0 errors, 2026-12-12; Part 4 time series blocked on snapshot days, Part 6 ethics write-up not yet written) |
 | E5 | `slides.pdf` | `reports/slides.pdf` | NOT STARTED |
 
 ## F. Report structure (assignment)
@@ -86,7 +86,7 @@ _Last updated: 2026-11-08 (end of Phase 2)_
 | F6 | Model: target, features, train/test, baseline comparison | NOT STARTED |
 | F7 | Ethics & limitations | NOT STARTED |
 | F8 | Conclusion and recommendations | NOT STARTED |
-| F9 | Contribution table (signed) — individual project: one row, signed by you | NOT STARTED |
+| F9 | Contribution table (signed) — individual project: one row, signed by you | IN PROGRESS (drafted, unsigned, in `docs/defence_script.md`) |
 | F10 | References; appendix with data dictionary | NOT STARTED |
 
 ## G. Defence
@@ -94,8 +94,8 @@ _Last updated: 2026-11-08 (end of Phase 2)_
 | # | Item | Status |
 |---|---|---|
 | G1 | 10-minute presentation (you present every part) | NOT STARTED |
-| G2 | Be able to run collection script / a notebook cell live | Scripts runnable; needs key |
-| G3 | Q&A preparation (`docs/defence_qa.md`) | NOT STARTED |
+| G2 | Be able to run collection script / a notebook cell live | Scripts runnable; API key working, verified live 2026-12-12 |
+| G3 | Q&A preparation | DONE (first draft): `docs/defence_script.md` — per-part talking points, anticipated questions, and what to run live |
 
 ## H. Differences between the master prompt and the assignment, and how they were resolved
 

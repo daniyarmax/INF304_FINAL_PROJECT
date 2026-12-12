@@ -1,0 +1,2166 @@
+{
+  "_request": {
+    "endpoint": "videos",
+    "params": {
+      "part": "snippet,contentDetails,statistics,player",
+      "id": "0U-oIY133f8,8eHWcUhrfxI,A7sktHn7dxs,BngdSfVHPHg,Bwd4BTAKTxI,CrGqikvX66s,DT8fQK-gA5A,Fg4MCG8RCA4,JFaThdI2rNc,M6Rk9zsIgds,MiIw2ZaKDuk,PZ8K1a7wEA4,QXvT118TUGE,Qqn87uTccg0,SSJEOWNRVLQ,VWuvXTSHglA,X0qWMo4oIcs,ZppWee_tomk,aS_1w5jDTv4,bGgWnohhmtI,bt-PpgJQ-_o,foZOa_7Rv0E,g9rcCO3UAGI,iEQEubXOxAw,jWxK-1wyLTQ,kVHJ2n5yg-c,k_KABfw1vEY,raay3CyeIG0,t1fcmB5HsaI,zkUF_-MdtxA",
+      "maxHeight": 720,
+      "maxResults": 50
+    },
+    "requested_at": "2026-12-12T11:43:34Z",
+    "run_id": "20261212T114317Z"
+  },
+  "response": {
+    "kind": "youtube#videoListResponse",
+    "etag": "lacZ5lfeifOhvH7qW52Xtx4Hi4k",
+    "items": [
+      {
+        "kind": "youtube#video",
+        "etag": "3B77XDKmsEkgTGKRO0TPja9r7V8",
+        "id": "0U-oIY133f8",
+        "snippet": {
+          "publishedAt": "2026-01-27T16:34:33Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Адиль Айшуаков - Весь монолог на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/0U-oIY133f8/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/0U-oIY133f8/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/0U-oIY133f8/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/0U-oIY133f8/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/0U-oIY133f8/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Адиль Айшуаков - Весь монолог на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT1M25S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "25682",
+          "likeCount": "919",
+          "favoriteCount": "0",
+          "commentCount": "17"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/0U-oIY133f8\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "3FhcZmitbO19sPrVbhGK19RAWkk",
+        "id": "8eHWcUhrfxI",
+        "snippet": {
+          "publishedAt": "2026-01-04T13:47:14Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Абай Женесов - Романтика в подъезде",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/8eHWcUhrfxI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/8eHWcUhrfxI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/8eHWcUhrfxI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/8eHWcUhrfxI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/8eHWcUhrfxI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Абай Женесов - Романтика в подъезде",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT1M14S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "28261",
+          "likeCount": "562",
+          "favoriteCount": "0",
+          "commentCount": "13"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/8eHWcUhrfxI\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "hXu--BDhLmQaViHUX6AOKseCvrw",
+        "id": "A7sktHn7dxs",
+        "snippet": {
+          "publishedAt": "2026-06-13T18:29:19Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Асхат Ибитанов - весь монолог смотрите на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/A7sktHn7dxs/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/A7sktHn7dxs/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/A7sktHn7dxs/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/A7sktHn7dxs/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/A7sktHn7dxs/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Асхат Ибитанов - весь монолог смотрите на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT45S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "29518",
+          "likeCount": "843",
+          "favoriteCount": "0",
+          "commentCount": "6"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/A7sktHn7dxs\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "niFk1kdgi5YL55oPo36F3RQFxjg",
+        "id": "BngdSfVHPHg",
+        "snippet": {
+          "publishedAt": "2026-02-26T15:00:27Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "СУНКАР ЖАКСЫБАЕВ - Свидание на кухне I Stand Up Astana",
+          "description": "В этом монологе Сункар расскажет о том, как тяжело быть романтичным, когда у тебя есть дети, и о своём непонимании жалоб людей.\nПриятного просмотра!\n\nСункар Жаксыбаев - https://www.instagram.com/sunkar_zhaxybayev/\n\nStand Up Astana - это сообщество профессиональных комиков, которые шутят на темы, близкие каждому. Здесь есть над чем посмеяться и над чем задуматься! Спасибо, что вы с нами! \n\nПодпишись на наш Instagram:\nhttps://www.instagram.com/standupastana/\n\nНаша основная площадка:\nhttps://www.instagram.com/bar.carlin/\n\nа также подпишись на наших комиков:\nГалым Калиакбаров \nhttps://www.instagram.com/galymkaliakbarov \nАйна Мусина \nhttps://www.instagram.com/ainamussinastandup/\nЗарина Байболова\nhttps://www.instagram.com/zarina_baibolova/\nМадина Байболова \nhttps://www.instagram.com/baibolova_madina/\nАсет Уваев \nhttps://www.instagram.com/asset_uvayev/\nАлексей Луговской \nhttps://www.instagram.com/lugovskoj/\nДжамбул Кульдеев \nhttps://www.instagram.com/djambul_kuldeyev/\nАсхат Ибитанов\nhttps://www.instagram.com/askhat_ibitanov/\nСлава Клочков\nhttps://www.instagram.com/slava__klochkov/\nЗарина Есембаева \nhttps://www.instagram.com/zarina_yessembayeva/\nАида Асаубаева\nhttps://www.instagram.com/assaubaeva/\nУлыхан Райсханов\nhttps://www.instagram.com/ulykhan_raiskhanov/\nАбай Женесов\nhttps://www.instagram.com/zhenesov/\nНурлан Рахымбаев\nhttps://www.instagram.com/nurlan.rahymbayev/\nРустем Мереке\nhttps://www.instagram.com/rustemmereke/\nРустем Сарсенбеков\nhttps://www.instagram.com/rustem_ursus/\nАдиль Айшуаков\nhttps://www.instagram.com/adil_aishuakov/\nАрнур Шоланов\nhttps://www.instagram.com/arnursholanov/\nСункар Жаксыбаев\nhttps://www.instagram.com/sunkar_zhaxybayev/\nСултанбек Аубакиров\nhttps://www.instagram.com/sulta7sk/\nКамилла Амирханова\nhttps://www.instagram.com/kamillendo2/\n\nМы развиваем Stand Up культуру в Казахстане!\n\nПо поводу сотрудничества можете писать по номеру: +7 705 106 6969‬\n\n#стендап #казахстан #стендапастана #стендаплучшее #стендапкомик #standup #standupcomedy #standupastana #астана #юмор",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/BngdSfVHPHg/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/BngdSfVHPHg/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/BngdSfVHPHg/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/BngdSfVHPHg/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/BngdSfVHPHg/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "СУНКАР ЖАКСЫБАЕВ - Свидание на кухне I Stand Up Astana",
+            "description": "В этом монологе Сункар расскажет о том, как тяжело быть романтичным, когда у тебя есть дети, и о своём непонимании жалоб людей.\nПриятного просмотра!\n\nСункар Жаксыбаев - https://www.instagram.com/sunkar_zhaxybayev/\n\nStand Up Astana - это сообщество профессиональных комиков, которые шутят на темы, близкие каждому. Здесь есть над чем посмеяться и над чем задуматься! Спасибо, что вы с нами! \n\nПодпишись на наш Instagram:\nhttps://www.instagram.com/standupastana/\n\nНаша основная площадка:\nhttps://www.instagram.com/bar.carlin/\n\nа также подпишись на наших комиков:\nГалым Калиакбаров \nhttps://www.instagram.com/galymkaliakbarov \nАйна Мусина \nhttps://www.instagram.com/ainamussinastandup/\nЗарина Байболова\nhttps://www.instagram.com/zarina_baibolova/\nМадина Байболова \nhttps://www.instagram.com/baibolova_madina/\nАсет Уваев \nhttps://www.instagram.com/asset_uvayev/\nАлексей Луговской \nhttps://www.instagram.com/lugovskoj/\nДжамбул Кульдеев \nhttps://www.instagram.com/djambul_kuldeyev/\nАсхат Ибитанов\nhttps://www.instagram.com/askhat_ibitanov/\nСлава Клочков\nhttps://www.instagram.com/slava__klochkov/\nЗарина Есембаева \nhttps://www.instagram.com/zarina_yessembayeva/\nАида Асаубаева\nhttps://www.instagram.com/assaubaeva/\nУлыхан Райсханов\nhttps://www.instagram.com/ulykhan_raiskhanov/\nАбай Женесов\nhttps://www.instagram.com/zhenesov/\nНурлан Рахымбаев\nhttps://www.instagram.com/nurlan.rahymbayev/\nРустем Мереке\nhttps://www.instagram.com/rustemmereke/\nРустем Сарсенбеков\nhttps://www.instagram.com/rustem_ursus/\nАдиль Айшуаков\nhttps://www.instagram.com/adil_aishuakov/\nАрнур Шоланов\nhttps://www.instagram.com/arnursholanov/\nСункар Жаксыбаев\nhttps://www.instagram.com/sunkar_zhaxybayev/\nСултанбек Аубакиров\nhttps://www.instagram.com/sulta7sk/\nКамилла Амирханова\nhttps://www.instagram.com/kamillendo2/\n\nМы развиваем Stand Up культуру в Казахстане!\n\nПо поводу сотрудничества можете писать по номеру: +7 705 106 6969‬\n\n#стендап #казахстан #стендапастана #стендаплучшее #стендапкомик #standup #standupcomedy #standupastana #астана #юмор"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT9M53S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "20131",
+          "likeCount": "1066",
+          "favoriteCount": "0",
+          "commentCount": "82"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"1280\" height=\"720\" src=\"https://www.youtube.com/embed/BngdSfVHPHg\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "1280"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "An5x1e7Rq8O2Dsqr9TkDMKGk0ig",
+        "id": "Bwd4BTAKTxI",
+        "snippet": {
+          "publishedAt": "2026-09-10T15:11:53Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Максат Сыдыков - новый монолог на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Bwd4BTAKTxI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Bwd4BTAKTxI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Bwd4BTAKTxI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Bwd4BTAKTxI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Bwd4BTAKTxI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Максат Сыдыков - новый монолог на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT54S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "27437",
+          "likeCount": "1038",
+          "favoriteCount": "0",
+          "commentCount": "29"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/Bwd4BTAKTxI\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "8aM5ZG_wKCXowDmGOZ9keyoQOTQ",
+        "id": "CrGqikvX66s",
+        "snippet": {
+          "publishedAt": "2026-07-02T15:01:16Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Аида Асаубаева - новый монолог на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/CrGqikvX66s/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/CrGqikvX66s/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/CrGqikvX66s/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/CrGqikvX66s/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/CrGqikvX66s/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Аида Асаубаева - новый монолог на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT1M14S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "12662",
+          "likeCount": "340",
+          "favoriteCount": "0",
+          "commentCount": "8"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/CrGqikvX66s\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "17ZwujCzHMgqC4Ec5zWIQrZw_WQ",
+        "id": "DT8fQK-gA5A",
+        "snippet": {
+          "publishedAt": "2026-02-21T08:01:56Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Асхат Ибитанов - Весь монолог на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/DT8fQK-gA5A/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/DT8fQK-gA5A/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/DT8fQK-gA5A/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/DT8fQK-gA5A/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/DT8fQK-gA5A/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Асхат Ибитанов - Весь монолог на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT50S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "4938",
+          "likeCount": "107",
+          "favoriteCount": "0",
+          "commentCount": "2"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/DT8fQK-gA5A\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "0frKr_JlxnrdbePVVk_KgC3TAWY",
+        "id": "Fg4MCG8RCA4",
+        "snippet": {
+          "publishedAt": "2026-03-15T13:00:26Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Султанбек Аубакиров - весь монолог на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Fg4MCG8RCA4/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Fg4MCG8RCA4/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Fg4MCG8RCA4/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Fg4MCG8RCA4/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Fg4MCG8RCA4/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Султанбек Аубакиров - весь монолог на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT25S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "9808",
+          "likeCount": "144",
+          "favoriteCount": "0",
+          "commentCount": "3"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/Fg4MCG8RCA4\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "6rCOFFP5uFofoREOerEmUWXCv-A",
+        "id": "JFaThdI2rNc",
+        "snippet": {
+          "publishedAt": "2026-08-06T15:00:16Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "ДЖАМБУЛ КУЛЬДЕЕВ - Моя Вселенная I Stand Up Astana",
+          "description": "Всем привет! Это Джамбул Кульдеев, и это мой новый монолог.\n\nМой отец женился в 67 лет и в этом монологе я поделился со своими мыслями по этому поводу. Напишите в комментариях какие могут быть плюсы и минусы позднего брака. Приятного просмотра!\n\nhttps://www.instagram.com/djambul_kuldeyev/\nStand Up Astana - это сообщество профессиональных комиков, которые шутят на темы, близкие каждому. Здесь есть над чем посмеяться и над чем задуматься! Спасибо, что вы с нами! \n\nПодпишись на наш Instagram:\nhttps://www.instagram.com/standupastana/\n\nНаша основная площадка:\nhttps://www.instagram.com/bar.carlin/\n\nМы развиваем Stand Up культуру в Казахстане!\n\nПо поводу сотрудничества можете писать по номеру: +7 705 106 6969‬\n\n#стендап #казахстан #стендапастана #стендаплучшее #стендапкомик #standup #standupcomedy #standupastana #астана #юмор",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/JFaThdI2rNc/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/JFaThdI2rNc/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/JFaThdI2rNc/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/JFaThdI2rNc/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/JFaThdI2rNc/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "fhd": {
+              "url": "https://i.ytimg.com/vi/JFaThdI2rNc/fhddefault.jpg",
+              "width": 1920,
+              "height": 1080
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "ДЖАМБУЛ КУЛЬДЕЕВ - Моя Вселенная I Stand Up Astana",
+            "description": "Всем привет! Это Джамбул Кульдеев, и это мой новый монолог.\n\nМой отец женился в 67 лет и в этом монологе я поделился со своими мыслями по этому поводу. Напишите в комментариях какие могут быть плюсы и минусы позднего брака. Приятного просмотра!\n\nhttps://www.instagram.com/djambul_kuldeyev/\nStand Up Astana - это сообщество профессиональных комиков, которые шутят на темы, близкие каждому. Здесь есть над чем посмеяться и над чем задуматься! Спасибо, что вы с нами! \n\nПодпишись на наш Instagram:\nhttps://www.instagram.com/standupastana/\n\nНаша основная площадка:\nhttps://www.instagram.com/bar.carlin/\n\nМы развиваем Stand Up культуру в Казахстане!\n\nПо поводу сотрудничества можете писать по номеру: +7 705 106 6969‬\n\n#стендап #казахстан #стендапастана #стендаплучшее #стендапкомик #standup #standupcomedy #standupastana #астана #юмор"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT10M10S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "21621",
+          "likeCount": "1158",
+          "favoriteCount": "0",
+          "commentCount": "92"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"1280\" height=\"720\" src=\"https://www.youtube.com/embed/JFaThdI2rNc\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "1280"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "D-rYr67f-aJimn4ljWst7feGYqg",
+        "id": "M6Rk9zsIgds",
+        "snippet": {
+          "publishedAt": "2026-08-27T15:00:04Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Сольный стендап-концерт Айны Мусиной «Любовь побеждает» | Stand Up Astana",
+          "description": "Билеты на сольный концерт Айны Мусиной в вашем городе: \nhttps://ainamussina.com/\n\nСольный стендап-концерт Айны Мусиной «Любовь побеждает» - это честный и ироничный взгляд на отношения между женщиной и мужчиной: на бытовые неудобства совместной жизни, особенности отношений с молодым человеком и странные высказывания мужчин в интернете.\n\nАйна Мусина https://www.instagram.com/ainamussinastandup/ \n\nСольный концерт \"Оправдания\": https://youtu.be/Eu7BZbKr3So\nСольный концерт \"Всё, что нас не убивает\": https://youtu.be/SDw56YBq7kI \nСольный концерт \"40 намного лучше\": https://youtu.be/9pt1tWI1txM\n\nВсе монологи Айны Мусиной:\nhttps://www.youtube.com/playlist?list=PLQUoCcZQA5BWVk4qKVAzUOmYFIIAxeRDy \n\nStand Up Astana - это сообщество профессиональных комиков, которые шутят на темы, близкие каждому. Здесь есть над чем посмеяться и над чем задуматься! Спасибо, что вы с нами! \n\nПодпишись на наш Instagram:\nhttps://www.instagram.com/standupastana/\n\nНаша основная площадка:\nhttps://www.instagram.com/bar.carlin/\n\nМы развиваем Stand Up культуру в Казахстане!\n\nПо поводу сотрудничества можете писать по номеру: +7 705 106 6969‬\n\n#стендап #казахстан #стендапастана #стендаплучшее #стендапкомик #standup #standupcomedy #standupastana #астана #юмор",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/M6Rk9zsIgds/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/M6Rk9zsIgds/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/M6Rk9zsIgds/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/M6Rk9zsIgds/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/M6Rk9zsIgds/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "uhd": {
+              "url": "https://i.ytimg.com/vi/M6Rk9zsIgds/uhddefault.jpg",
+              "width": 3840,
+              "height": 2160
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "tags": [
+            "айнамусина",
+            "галымкалиакбаров",
+            "мусинастендап",
+            "калиакбаров",
+            "сабуров",
+            "нурлансабуров",
+            "стендапастана",
+            "чтобылодальше",
+            "галымстендап",
+            "руслантай",
+            "стендап",
+            "стендапказахстан",
+            "централстендап",
+            "тилегенеркинбеков",
+            "ансаган",
+            "славаникифоров",
+            "заринабайболова",
+            "мадинабайболова",
+            "дажмбулкульдеев",
+            "женщины",
+            "дети",
+            "юмор",
+            "шутки",
+            "семейныешутки",
+            "standup",
+            "standupastana",
+            "сергейорлов"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Сольный стендап-концерт Айны Мусиной «Любовь побеждает» | Stand Up Astana",
+            "description": "Билеты на сольный концерт Айны Мусиной в вашем городе: \nhttps://ainamussina.com/\n\nСольный стендап-концерт Айны Мусиной «Любовь побеждает» - это честный и ироничный взгляд на отношения между женщиной и мужчиной: на бытовые неудобства совместной жизни, особенности отношений с молодым человеком и странные высказывания мужчин в интернете.\n\nАйна Мусина https://www.instagram.com/ainamussinastandup/ \n\nСольный концерт \"Оправдания\": https://youtu.be/Eu7BZbKr3So\nСольный концерт \"Всё, что нас не убивает\": https://youtu.be/SDw56YBq7kI \nСольный концерт \"40 намного лучше\": https://youtu.be/9pt1tWI1txM\n\nВсе монологи Айны Мусиной:\nhttps://www.youtube.com/playlist?list=PLQUoCcZQA5BWVk4qKVAzUOmYFIIAxeRDy \n\nStand Up Astana - это сообщество профессиональных комиков, которые шутят на темы, близкие каждому. Здесь есть над чем посмеяться и над чем задуматься! Спасибо, что вы с нами! \n\nПодпишись на наш Instagram:\nhttps://www.instagram.com/standupastana/\n\nНаша основная площадка:\nhttps://www.instagram.com/bar.carlin/\n\nМы развиваем Stand Up культуру в Казахстане!\n\nПо поводу сотрудничества можете писать по номеру: +7 705 106 6969‬\n\n#стендап #казахстан #стендапастана #стендаплучшее #стендапкомик #standup #standupcomedy #standupastana #астана #юмор"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT1H14M37S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "1732861",
+          "likeCount": "34053",
+          "favoriteCount": "0",
+          "commentCount": "2087"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"1280\" height=\"720\" src=\"https://www.youtube.com/embed/M6Rk9zsIgds\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "1280"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "8aq5EaKmVyZDOsGMoOwZmxjILOo",
+        "id": "MiIw2ZaKDuk",
+        "snippet": {
+          "publishedAt": "2026-02-17T13:56:42Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Улыхан Райсханов - Весь монолог на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/MiIw2ZaKDuk/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/MiIw2ZaKDuk/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/MiIw2ZaKDuk/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/MiIw2ZaKDuk/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/MiIw2ZaKDuk/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Улыхан Райсханов - Весь монолог на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT59S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "183830",
+          "likeCount": "6330",
+          "favoriteCount": "0",
+          "commentCount": "73"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/MiIw2ZaKDuk\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "Tv1C_T4WOYnlvSdwVJPcVbz_gTk",
+        "id": "PZ8K1a7wEA4",
+        "snippet": {
+          "publishedAt": "2026-02-15T13:58:48Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Улыхан Райсханов - Весь монолог на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/PZ8K1a7wEA4/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/PZ8K1a7wEA4/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/PZ8K1a7wEA4/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/PZ8K1a7wEA4/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/PZ8K1a7wEA4/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Улыхан Райсханов - Весь монолог на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT2M2S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "24940",
+          "likeCount": "1442",
+          "favoriteCount": "0",
+          "commentCount": "16"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/PZ8K1a7wEA4\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "xBxLe7c8sUzTwsm8h8f1gRFvptI",
+        "id": "QXvT118TUGE",
+        "snippet": {
+          "publishedAt": "2026-03-17T17:19:01Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Султанбек Аубакиров - весь монолог на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/QXvT118TUGE/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/QXvT118TUGE/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/QXvT118TUGE/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/QXvT118TUGE/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/QXvT118TUGE/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Султанбек Аубакиров - весь монолог на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT53S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "10266",
+          "likeCount": "138",
+          "favoriteCount": "0",
+          "commentCount": "2"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/QXvT118TUGE\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "97uYzCs1LgrRHE0uECftXtmkZAk",
+        "id": "Qqn87uTccg0",
+        "snippet": {
+          "publishedAt": "2026-04-16T15:00:45Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "ТЕМИРЛАН УТЕГАЛИЕВ - Казахские родственники I Stand Up Astana",
+          "description": "Astana Comedy Fest c 30 апреля по 3 мая. Билеты: http://ticketon.kz/promo/astana-comedy-fest\n\nВ своем первом монологе Темирлан расскажет, о своих родственниках, как стать хорошим отцом и какие у него предпочтения среди бомжей. \nПриятного просмотра!\n\nТемирлан Утегалиев - https://www.instagram.com/utegalievtemirlan\n\nStand Up Astana - это сообщество профессиональных комиков, которые шутят на темы, близкие каждому. Здесь есть над чем посмеяться и над чем задуматься! Спасибо, что вы с нами! \n\nПодпишись на наш Instagram:\nhttps://www.instagram.com/standupastana/\n\nНаша основная площадка:\nhttps://www.instagram.com/bar.carlin/\n\nМы развиваем Stand Up культуру в Казахстане!\n\nПо поводу сотрудничества можете писать по номеру: +7 705 106 6969‬\n\n#стендап #казахстан #стендапастана #стендаплучшее #стендапкомик #standup #standupcomedy #standupastana #астана #юмор",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Qqn87uTccg0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Qqn87uTccg0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Qqn87uTccg0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Qqn87uTccg0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Qqn87uTccg0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "fhd": {
+              "url": "https://i.ytimg.com/vi/Qqn87uTccg0/fhddefault.jpg",
+              "width": 1920,
+              "height": 1080
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "ТЕМИРЛАН УТЕГАЛИЕВ - Казахские родственники I Stand Up Astana",
+            "description": "Astana Comedy Fest c 30 апреля по 3 мая. Билеты: http://ticketon.kz/promo/astana-comedy-fest\n\nВ своем первом монологе Темирлан расскажет, о своих родственниках, как стать хорошим отцом и какие у него предпочтения среди бомжей. \nПриятного просмотра!\n\nТемирлан Утегалиев - https://www.instagram.com/utegalievtemirlan\n\nStand Up Astana - это сообщество профессиональных комиков, которые шутят на темы, близкие каждому. Здесь есть над чем посмеяться и над чем задуматься! Спасибо, что вы с нами! \n\nПодпишись на наш Instagram:\nhttps://www.instagram.com/standupastana/\n\nНаша основная площадка:\nhttps://www.instagram.com/bar.carlin/\n\nМы развиваем Stand Up культуру в Казахстане!\n\nПо поводу сотрудничества можете писать по номеру: +7 705 106 6969‬\n\n#стендап #казахстан #стендапастана #стендаплучшее #стендапкомик #standup #standupcomedy #standupastana #астана #юмор"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT13M33S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "261292",
+          "likeCount": "8221",
+          "favoriteCount": "0",
+          "commentCount": "849"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"1280\" height=\"720\" src=\"https://www.youtube.com/embed/Qqn87uTccg0\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "1280"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "B-OCEid9oMtil9DlIpiTZoMA0R0",
+        "id": "SSJEOWNRVLQ",
+        "snippet": {
+          "publishedAt": "2026-04-16T15:03:16Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Темирлан Утегалиев - новый монолог на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/SSJEOWNRVLQ/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/SSJEOWNRVLQ/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/SSJEOWNRVLQ/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/SSJEOWNRVLQ/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/SSJEOWNRVLQ/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Темирлан Утегалиев - новый монолог на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT1M10S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "555392",
+          "likeCount": "7353",
+          "favoriteCount": "0",
+          "commentCount": "213"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/SSJEOWNRVLQ\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "awAeEqIu1rj7pZzwbKmnx6uEHqo",
+        "id": "VWuvXTSHglA",
+        "snippet": {
+          "publishedAt": "2026-07-02T15:00:33Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "АИДА АСАУБАЕВА - Начинающая милфа I Stand Up Astana",
+          "description": "Standup – ваш промокод на скидку 50% на первую поездку в Яндекс Go Межгород! \n\nПривет! Меня зовут Аида, и это мой новый монолог.\nЯ была уверена, что парень младше меня - это вообще не моя история. Но получилось чуть-чуть иначе. Здесь всё честно: как я офигела, когда узнала его возраст, как пыталась не чувствовать себя старой и почему в какой-то момент поняла, что возраст вообще не главный повод переживать в отношениях.\nБуду благодарна за ваши лайки, комментарии и обратную связь. Приятного просмотра!\n\nhttps://www.instagram.com/assaubaeva/\n\nПредыдущие монологи Аиды:\nhttps://youtu.be/pwVFvUlBC_s\nhttps://youtu.be/1DUmEqsMi48\nhttps://youtu.be/_lLmBW5wEOw\nhttps://youtu.be/Vk9_sGEPTZk\nhttps://youtu.be/hHEadGiI1Z8\n\nStand Up Astana - это сообщество профессиональных комиков, которые шутят на темы, близкие каждому. Здесь есть над чем посмеяться и над чем задуматься! Спасибо, что вы с нами! \n\nПодпишись на наш Instagram:\nhttps://www.instagram.com/standupastana/\n\nНаша основная площадка:\nhttps://www.instagram.com/bar.carlin/\n\nМы развиваем Stand Up культуру в Казахстане!\n\nПо поводу сотрудничества можете писать по номеру: +7 705 106 6969‬\n\n#стендап #казахстан #стендапастана #стендаплучшее #стендапкомик #standup #standupcomedy #standupastana #астана #юмор",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/VWuvXTSHglA/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/VWuvXTSHglA/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/VWuvXTSHglA/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/VWuvXTSHglA/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/VWuvXTSHglA/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "fhd": {
+              "url": "https://i.ytimg.com/vi/VWuvXTSHglA/fhddefault.jpg",
+              "width": 1920,
+              "height": 1080
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "АИДА АСАУБАЕВА - Начинающая милфа I Stand Up Astana",
+            "description": "Standup – ваш промокод на скидку 50% на первую поездку в Яндекс Go Межгород! \n\nПривет! Меня зовут Аида, и это мой новый монолог.\nЯ была уверена, что парень младше меня - это вообще не моя история. Но получилось чуть-чуть иначе. Здесь всё честно: как я офигела, когда узнала его возраст, как пыталась не чувствовать себя старой и почему в какой-то момент поняла, что возраст вообще не главный повод переживать в отношениях.\nБуду благодарна за ваши лайки, комментарии и обратную связь. Приятного просмотра!\n\nhttps://www.instagram.com/assaubaeva/\n\nПредыдущие монологи Аиды:\nhttps://youtu.be/pwVFvUlBC_s\nhttps://youtu.be/1DUmEqsMi48\nhttps://youtu.be/_lLmBW5wEOw\nhttps://youtu.be/Vk9_sGEPTZk\nhttps://youtu.be/hHEadGiI1Z8\n\nStand Up Astana - это сообщество профессиональных комиков, которые шутят на темы, близкие каждому. Здесь есть над чем посмеяться и над чем задуматься! Спасибо, что вы с нами! \n\nПодпишись на наш Instagram:\nhttps://www.instagram.com/standupastana/\n\nНаша основная площадка:\nhttps://www.instagram.com/bar.carlin/\n\nМы развиваем Stand Up культуру в Казахстане!\n\nПо поводу сотрудничества можете писать по номеру: +7 705 106 6969‬\n\n#стендап #казахстан #стендапастана #стендаплучшее #стендапкомик #standup #standupcomedy #standupastana #астана #юмор"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT9M50S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "49972",
+          "likeCount": "2243",
+          "favoriteCount": "0",
+          "commentCount": "120"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"1280\" height=\"720\" src=\"https://www.youtube.com/embed/VWuvXTSHglA\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "1280"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "jbavYLG66QE9_37911xIA9VEpEo",
+        "id": "X0qWMo4oIcs",
+        "snippet": {
+          "publishedAt": "2026-10-13T15:40:52Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Нурлан Рахымбаев - весь монолог на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/X0qWMo4oIcs/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/X0qWMo4oIcs/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/X0qWMo4oIcs/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/X0qWMo4oIcs/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/X0qWMo4oIcs/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Нурлан Рахымбаев - весь монолог на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT1M4S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "51764",
+          "likeCount": "1060",
+          "favoriteCount": "0",
+          "commentCount": "17"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/X0qWMo4oIcs\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "e8BuosWYn09KENMvz43e-stD4Ac",
+        "id": "ZppWee_tomk",
+        "snippet": {
+          "publishedAt": "2026-12-10T15:00:05Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "СУНКАР ЖАКСЫБАЕВ - Джентльмен I Stand Up Astana",
+          "description": "Здесь можно купить билеты на концерты наших комиков в ваших городах: https://standupastana.kz\n\nВ этом монологе Сункар расскажет о своем отношении к зумерам, ситуациям на дорогах и ревности жены! Приятного просмотра.\n\nhttps://www.instagram.com/sunkar_zhaxybayev/\n\nStand Up Astana - это сообщество профессиональных комиков, которые шутят на темы, близкие каждому. Здесь есть над чем посмеяться и над чем задуматься! Спасибо, что вы с нами! \n\nПодпишись на наш Instagram:\nhttps://www.instagram.com/standupastana/\n\nНаша основная площадка:\nhttps://www.instagram.com/bar.carlin/\n\nМы развиваем Stand Up культуру в Казахстане!\n\nПо поводу сотрудничества можете писать по номеру: +7 705 106 6969‬\n\n#стендап #казахстан #стендапастана #стендаплучшее #стендапкомик #standup #standupcomedy #standupastana #астана #юмор",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/ZppWee_tomk/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/ZppWee_tomk/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/ZppWee_tomk/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/ZppWee_tomk/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/ZppWee_tomk/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "fhd": {
+              "url": "https://i.ytimg.com/vi/ZppWee_tomk/fhddefault.jpg",
+              "width": 1920,
+              "height": 1080
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "tags": [
+            "мужчины",
+            "женщины",
+            "пробки",
+            "дороги",
+            "жены",
+            "ревность",
+            "зумеры",
+            "скуф",
+            "сабуров",
+            "айнамусина",
+            "галымкалиакбаров",
+            "мусинастендап",
+            "калиакбаров",
+            "нурлансабуров",
+            "стендапастана",
+            "чтобылодальше",
+            "галымстендап",
+            "руслантай",
+            "стендап",
+            "стендапказахстан",
+            "централстендап",
+            "тилегенеркинбеков",
+            "ансаган",
+            "славаникифоров",
+            "заринабайболова",
+            "мадинабайболова",
+            "дажмбулкульдеев",
+            "дети",
+            "юмор",
+            "шутки",
+            "семейныешутки",
+            "standup",
+            "standupastana",
+            "сергейорлов"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "СУНКАР ЖАКСЫБАЕВ - Джентльмен I Stand Up Astana",
+            "description": "Здесь можно купить билеты на концерты наших комиков в ваших городах: https://standupastana.kz\n\nВ этом монологе Сункар расскажет о своем отношении к зумерам, ситуациям на дорогах и ревности жены! Приятного просмотра.\n\nhttps://www.instagram.com/sunkar_zhaxybayev/\n\nStand Up Astana - это сообщество профессиональных комиков, которые шутят на темы, близкие каждому. Здесь есть над чем посмеяться и над чем задуматься! Спасибо, что вы с нами! \n\nПодпишись на наш Instagram:\nhttps://www.instagram.com/standupastana/\n\nНаша основная площадка:\nhttps://www.instagram.com/bar.carlin/\n\nМы развиваем Stand Up культуру в Казахстане!\n\nПо поводу сотрудничества можете писать по номеру: +7 705 106 6969‬\n\n#стендап #казахстан #стендапастана #стендаплучшее #стендапкомик #standup #standupcomedy #standupastana #астана #юмор"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT8M58S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "9304",
+          "likeCount": "260",
+          "favoriteCount": "0",
+          "commentCount": "18"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"1280\" height=\"720\" src=\"https://www.youtube.com/embed/ZppWee_tomk\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "1280"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "6HNm8y162xgquXqODI8Pdfi79vo",
+        "id": "aS_1w5jDTv4",
+        "snippet": {
+          "publishedAt": "2026-10-22T15:00:13Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "УЛЫХАН РАЙСХАНОВ - Не был на родах - не отец I Stand Up Astana",
+          "description": "Здесь можно купить билеты на концерты наших комиков в ваших городах: https://standupastana.kz/tur\n\nВ этом монологе Улыхан расскажет о том, как воспитывать четверых детей, о его отношениях с женой и про партнерские роды. Приятного просмотра!\n\nhttps://www.instagram.com/ulykhan_raiskhanov/\n\nStand Up Astana - это сообщество профессиональных комиков, которые шутят на темы, близкие каждому. Здесь есть над чем посмеяться и над чем задуматься! Спасибо, что вы с нами! \n\nПодпишись на наш Instagram:\nhttps://www.instagram.com/standupastana/\n\nНаша основная площадка:\nhttps://www.instagram.com/bar.carlin/\n\nМы развиваем Stand Up культуру в Казахстане!\n\nПо поводу сотрудничества можете писать по номеру: +7 705 106 6969‬\n\n#стендап #казахстан #стендапастана #стендаплучшее #стендапкомик #standup #standupcomedy #standupastana #астана #юмор",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/aS_1w5jDTv4/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/aS_1w5jDTv4/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/aS_1w5jDTv4/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/aS_1w5jDTv4/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/aS_1w5jDTv4/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "fhd": {
+              "url": "https://i.ytimg.com/vi/aS_1w5jDTv4/fhddefault.jpg",
+              "width": 1920,
+              "height": 1080
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "tags": [
+            "арнатутепбергенов",
+            "арнольдгазизович",
+            "арнат",
+            "спарта",
+            "командаастана",
+            "шоузвезды",
+            "квн",
+            "юмор",
+            "смех",
+            "шоуигра",
+            "айнамусина",
+            "галымкалиакбаров",
+            "мусинастендап",
+            "калиакбаров",
+            "сабуров",
+            "нурлансабуров",
+            "стендапастана",
+            "чтобылодальше",
+            "галымстендап",
+            "руслантай",
+            "стендап",
+            "стендапказахстан",
+            "централстендап",
+            "тилегенеркинбеков",
+            "ансаган",
+            "славаникифоров",
+            "заринабайболова",
+            "мадинабайболова",
+            "дажмбулкульдеев",
+            "женщины",
+            "дети",
+            "шутки",
+            "семейныешутки",
+            "standup",
+            "standupastana",
+            "сергейорлов"
+          ],
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "УЛЫХАН РАЙСХАНОВ - Не был на родах - не отец I Stand Up Astana",
+            "description": "Здесь можно купить билеты на концерты наших комиков в ваших городах: https://standupastana.kz/tur\n\nВ этом монологе Улыхан расскажет о том, как воспитывать четверых детей, о его отношениях с женой и про партнерские роды. Приятного просмотра!\n\nhttps://www.instagram.com/ulykhan_raiskhanov/\n\nStand Up Astana - это сообщество профессиональных комиков, которые шутят на темы, близкие каждому. Здесь есть над чем посмеяться и над чем задуматься! Спасибо, что вы с нами! \n\nПодпишись на наш Instagram:\nhttps://www.instagram.com/standupastana/\n\nНаша основная площадка:\nhttps://www.instagram.com/bar.carlin/\n\nМы развиваем Stand Up культуру в Казахстане!\n\nПо поводу сотрудничества можете писать по номеру: +7 705 106 6969‬\n\n#стендап #казахстан #стендапастана #стендаплучшее #стендапкомик #standup #standupcomedy #standupastana #астана #юмор"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT10M35S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "23266",
+          "likeCount": "572",
+          "favoriteCount": "0",
+          "commentCount": "42"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"1280\" height=\"720\" src=\"https://www.youtube.com/embed/aS_1w5jDTv4\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "1280"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "P-1MGMKFZAy0DqvxThhby2Y8IjY",
+        "id": "bGgWnohhmtI",
+        "snippet": {
+          "publishedAt": "2026-06-22T17:21:55Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Мы росли, шутили, собирали залы - теперь вспоминаем прошедшие 5 лет сообщества StandUp Astana",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/bGgWnohhmtI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/bGgWnohhmtI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/bGgWnohhmtI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/bGgWnohhmtI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/bGgWnohhmtI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Мы росли, шутили, собирали залы - теперь вспоминаем прошедшие 5 лет сообщества StandUp Astana",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT23S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "37059",
+          "likeCount": "382",
+          "favoriteCount": "0",
+          "commentCount": "2"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/bGgWnohhmtI\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "XFWeanOKLgtSoWm0JuDrbymKfZ0",
+        "id": "bt-PpgJQ-_o",
+        "snippet": {
+          "publishedAt": "2026-04-07T15:51:41Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Ардан Галымулы - весь монолог на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/bt-PpgJQ-_o/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/bt-PpgJQ-_o/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/bt-PpgJQ-_o/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/bt-PpgJQ-_o/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/bt-PpgJQ-_o/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Ардан Галымулы - весь монолог на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT1M34S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "44205",
+          "likeCount": "1693",
+          "favoriteCount": "0",
+          "commentCount": "54"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/bt-PpgJQ-_o\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "zVoOiIL0XWo6ItIQIruMH2L4fM8",
+        "id": "foZOa_7Rv0E",
+        "snippet": {
+          "publishedAt": "2026-02-24T08:14:59Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Асхат Ибитанов - Весь монолог на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/foZOa_7Rv0E/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/foZOa_7Rv0E/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/foZOa_7Rv0E/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/foZOa_7Rv0E/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/foZOa_7Rv0E/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Асхат Ибитанов - Весь монолог на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT1M38S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "9536",
+          "likeCount": "265",
+          "favoriteCount": "0",
+          "commentCount": "4"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/foZOa_7Rv0E\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "fJ4_w86VTSXchrtqe2BMX6Tz2Uw",
+        "id": "g9rcCO3UAGI",
+        "snippet": {
+          "publishedAt": "2025-12-14T10:55:54Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Нурлан Рахымбаев - Страх больших денег",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/g9rcCO3UAGI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/g9rcCO3UAGI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/g9rcCO3UAGI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/g9rcCO3UAGI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/g9rcCO3UAGI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Нурлан Рахымбаев - Страх больших денег",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT13S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "38799",
+          "likeCount": "400",
+          "favoriteCount": "0",
+          "commentCount": "8"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/g9rcCO3UAGI\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "OP-Zx8-mSUNot5zhcvvNYkzf2oQ",
+        "id": "iEQEubXOxAw",
+        "snippet": {
+          "publishedAt": "2026-11-05T15:45:54Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Арнур Шоланов - новый монолог на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/iEQEubXOxAw/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/iEQEubXOxAw/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/iEQEubXOxAw/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/iEQEubXOxAw/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/iEQEubXOxAw/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Арнур Шоланов - новый монолог на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT2M17S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "48209",
+          "likeCount": "1388",
+          "favoriteCount": "0",
+          "commentCount": "33"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/iEQEubXOxAw\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "F_noWO-UJxHuVTk3TE09i_tTjU0",
+        "id": "jWxK-1wyLTQ",
+        "snippet": {
+          "publishedAt": "2026-08-16T05:51:18Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Джамбул Кульдеев - весь монолог на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/jWxK-1wyLTQ/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/jWxK-1wyLTQ/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/jWxK-1wyLTQ/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/jWxK-1wyLTQ/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/jWxK-1wyLTQ/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Джамбул Кульдеев - весь монолог на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT53S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "25819",
+          "likeCount": "692",
+          "favoriteCount": "0",
+          "commentCount": "14"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/jWxK-1wyLTQ\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "8CvU_FcYCeD0_KEFz8vE9NuvPSc",
+        "id": "kVHJ2n5yg-c",
+        "snippet": {
+          "publishedAt": "2026-09-27T15:00:36Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Абай Женесов - весь монолог на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/kVHJ2n5yg-c/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/kVHJ2n5yg-c/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/kVHJ2n5yg-c/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/kVHJ2n5yg-c/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/kVHJ2n5yg-c/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Абай Женесов - весь монолог на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT34S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "11183",
+          "likeCount": "181",
+          "favoriteCount": "0",
+          "commentCount": "2"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/kVHJ2n5yg-c\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "RjCqZzW0RxwPZmc3s_KkwAb4sw8",
+        "id": "k_KABfw1vEY",
+        "snippet": {
+          "publishedAt": "2026-09-03T10:30:30Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Айна Мусина - весь концерт смотрите на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/k_KABfw1vEY/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/k_KABfw1vEY/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/k_KABfw1vEY/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/k_KABfw1vEY/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/k_KABfw1vEY/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Айна Мусина - весь концерт смотрите на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT55S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "153110",
+          "likeCount": "4602",
+          "favoriteCount": "0",
+          "commentCount": "62"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/k_KABfw1vEY\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "dddkLM23tnMTyxfu_3CnZBbpmik",
+        "id": "raay3CyeIG0",
+        "snippet": {
+          "publishedAt": "2026-10-20T16:01:25Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Темирлан Утегалиев - весь монолог на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/raay3CyeIG0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/raay3CyeIG0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/raay3CyeIG0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/raay3CyeIG0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/raay3CyeIG0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Темирлан Утегалиев - весь монолог на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT1M16S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "15011",
+          "likeCount": "478",
+          "favoriteCount": "0",
+          "commentCount": "6"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/raay3CyeIG0\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "Rhrdgxi2Fuid0gv90GsL0LnKZTU",
+        "id": "t1fcmB5HsaI",
+        "snippet": {
+          "publishedAt": "2026-06-10T15:15:58Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Камилла Амирханова - весь монолог на канале",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/t1fcmB5HsaI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/t1fcmB5HsaI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/t1fcmB5HsaI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/t1fcmB5HsaI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/t1fcmB5HsaI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Камилла Амирханова - весь монолог на канале",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT49S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "34173",
+          "likeCount": "1523",
+          "favoriteCount": "0",
+          "commentCount": "26"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/t1fcmB5HsaI\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "3q2N0tlT7Vhj40CxybvP3K9OOrU",
+        "id": "zkUF_-MdtxA",
+        "snippet": {
+          "publishedAt": "2025-12-19T14:57:06Z",
+          "channelId": "UCFf4HrfcJPfS4MnSlcr_SjQ",
+          "title": "Шоу “Шоу историй” - Асет Уваев - Бар “Приют бодливой козы”",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/zkUF_-MdtxA/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/zkUF_-MdtxA/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/zkUF_-MdtxA/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/zkUF_-MdtxA/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/zkUF_-MdtxA/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Stand Up Astana",
+          "categoryId": "23",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Шоу “Шоу историй” - Асет Уваев - Бар “Приют бодливой козы”",
+            "description": ""
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT1M46S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": true,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "26685",
+          "likeCount": "493",
+          "favoriteCount": "0",
+          "commentCount": "6"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/zkUF_-MdtxA\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "405"
+        }
+      }
+    ],
+    "pageInfo": {
+      "totalResults": 30,
+      "resultsPerPage": 30
+    }
+  }
+}

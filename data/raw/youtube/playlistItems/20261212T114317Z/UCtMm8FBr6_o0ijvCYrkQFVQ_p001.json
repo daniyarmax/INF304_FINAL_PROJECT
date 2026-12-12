@@ -1,0 +1,78 @@
+{
+  "_request": {
+    "endpoint": "playlistItems",
+    "params": {
+      "part": "contentDetails",
+      "playlistId": "UUtMm8FBr6_o0ijvCYrkQFVQ",
+      "maxResults": 50,
+      "pageToken": "EAAaHlBUOkNESWlFREk1TVRCRVJVUkZORE5FTmpZMFJEWQ"
+    },
+    "requested_at": "2026-12-12T11:44:16Z",
+    "run_id": "20261212T114317Z"
+  },
+  "response": {
+    "kind": "youtube#playlistItemListResponse",
+    "etag": "NV8LrTd2lJVxJhYdW-bUG-1MNV4",
+    "prevPageToken": "EAEaHlBUOkNESWlFREk1TVRCRVJVUkZORE5FTmpZMFJEWQ",
+    "items": [
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "L1lmFk9aLn_kDde-DZjGIOnhhMU",
+        "id": "VVV0TW04RkJyNl9vMGlqdkNZcmtRRlZRLkdvQ29QN0ZfR2Vz",
+        "contentDetails": {
+          "videoId": "GoCoP7F_Ges",
+          "videoPublishedAt": "2023-11-27T12:10:42Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "i39v1mOgpWdG1rqLlaGHfi7SDH8",
+        "id": "VVV0TW04RkJyNl9vMGlqdkNZcmtRRlZRLjNxMVd6ODlfdV9n",
+        "contentDetails": {
+          "videoId": "3q1Wz89_u_g",
+          "videoPublishedAt": "2023-09-22T09:00:07Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "UAwvauUCyysvEJed4rVoaDkXGhc",
+        "id": "VVV0TW04RkJyNl9vMGlqdkNZcmtRRlZRLlB2MWpRZ1owUWxV",
+        "contentDetails": {
+          "videoId": "Pv1jQgZ0QlU",
+          "videoPublishedAt": "2023-09-21T04:28:19Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "6BndHW3KLfzax3ZLzUWeujJmUhw",
+        "id": "VVV0TW04RkJyNl9vMGlqdkNZcmtRRlZRLlRzbElFdXpaS3lB",
+        "contentDetails": {
+          "videoId": "TslIEuzZKyA",
+          "videoPublishedAt": "2023-09-20T04:44:50Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "I6MQ7ozuYUR2xW91hTo7etQ-nUE",
+        "id": "VVV0TW04RkJyNl9vMGlqdkNZcmtRRlZRLnNZSkZoX3NGQlVv",
+        "contentDetails": {
+          "videoId": "sYJFh_sFBUo",
+          "videoPublishedAt": "2023-09-19T16:25:02Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "Nf_8nlaMemIwzLEUCLfiBxnBPkc",
+        "id": "VVV0TW04RkJyNl9vMGlqdkNZcmtRRlZRLjhDUWY5US00QXNJ",
+        "contentDetails": {
+          "videoId": "8CQf9Q-4AsI",
+          "videoPublishedAt": "2023-09-18T17:21:56Z"
+        }
+      }
+    ],
+    "pageInfo": {
+      "totalResults": 56,
+      "resultsPerPage": 50
+    }
+  }
+}

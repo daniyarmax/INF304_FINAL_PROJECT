@@ -1,0 +1,480 @@
+{
+  "_request": {
+    "endpoint": "videos",
+    "params": {
+      "part": "snippet,contentDetails,statistics,player",
+      "id": "G5kkP8DwAa8,M9unq41DtfA,R5CL_4mNYWA,bjzvaHFMtYI,it2Mm8WCPYw,nS4wdssZ8i4",
+      "maxHeight": 720,
+      "maxResults": 50
+    },
+    "requested_at": "2026-12-12T11:45:03Z",
+    "run_id": "20261212T114317Z"
+  },
+  "response": {
+    "kind": "youtube#videoListResponse",
+    "etag": "_ChqQyXLxxOOueIxyAuW_xpgMkY",
+    "items": [
+      {
+        "kind": "youtube#video",
+        "etag": "LlifB2hnBh1BDrDdSmMp-HSIQlA",
+        "id": "G5kkP8DwAa8",
+        "snippet": {
+          "publishedAt": "2026-02-11T12:00:22Z",
+          "channelId": "UChdcIvUsRkGUN0uMtLnGlrw",
+          "title": "Изменение Конституции Казахстана",
+          "description": "Тут дешёвые авиабилеты и новости о рейсах: https://t.me/+yFxBetqiqJc3ZTky\n\nАрзан ұшақ билеттері мен рейстер туралы жаңалықтар осында:\nhttps://t.me/+yFxBetqiqJc3ZTky\n\n00:00 - Начало\n01:05 - Что казахстанцы знают об изменениях\n08:27 - Ищем депутатов\n23:39 - Поправки про свободу слова\n29:31 - Комиссия по конституционной реформе\n30:06 - Реклама\n30:19 - Интервью с членом комиссии по конституционной реформе\n32:24 - Поправки про брак и семью\n33:07 - Поправки про цифровые документы\n35:31 - Кто эти люди, которые предложили поправки?\n38:40 - Поправки нужны власти?\n39:50 - Поправки по религии\n42:48 - Поправки по свободе слова\n55:38 - Почему убрали слово \"бесплатное\" в медицине и образовании?\n1:01:11 - Вице-президент и курултай\n1:11:00 - Про Хабар\n1:12:28 - Убрали про задержание на 72 часа\n1:14:17 - Про комиссию по конституционной реформе\n1:16:49 - Критика конституции\n1:20:16 - Для кого меняют конституцию?",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/G5kkP8DwAa8/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/G5kkP8DwAa8/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/G5kkP8DwAa8/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/G5kkP8DwAa8/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/G5kkP8DwAa8/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ОБОЖАЮ",
+          "tags": [
+            "конституция",
+            "конституция казахстана",
+            "изменения в конституцию",
+            "айдос сарым",
+            "марат шибутов",
+            "мажилис",
+            "парламент",
+            "курултай"
+          ],
+          "categoryId": "22",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Изменение Конституции Казахстана",
+            "description": "Тут дешёвые авиабилеты и новости о рейсах: https://t.me/+yFxBetqiqJc3ZTky\n\nАрзан ұшақ билеттері мен рейстер туралы жаңалықтар осында:\nhttps://t.me/+yFxBetqiqJc3ZTky\n\n00:00 - Начало\n01:05 - Что казахстанцы знают об изменениях\n08:27 - Ищем депутатов\n23:39 - Поправки про свободу слова\n29:31 - Комиссия по конституционной реформе\n30:06 - Реклама\n30:19 - Интервью с членом комиссии по конституционной реформе\n32:24 - Поправки про брак и семью\n33:07 - Поправки про цифровые документы\n35:31 - Кто эти люди, которые предложили поправки?\n38:40 - Поправки нужны власти?\n39:50 - Поправки по религии\n42:48 - Поправки по свободе слова\n55:38 - Почему убрали слово \"бесплатное\" в медицине и образовании?\n1:01:11 - Вице-президент и курултай\n1:11:00 - Про Хабар\n1:12:28 - Убрали про задержание на 72 часа\n1:14:17 - Про комиссию по конституционной реформе\n1:16:49 - Критика конституции\n1:20:16 - Для кого меняют конституцию?"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT1H22M44S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "693354",
+          "likeCount": "15874",
+          "favoriteCount": "0",
+          "commentCount": "6540"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"1280\" height=\"720\" src=\"https://www.youtube.com/embed/G5kkP8DwAa8\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "1280"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "rbNdXiyJxg8Lnt8vjXD-iRWfz_8",
+        "id": "M9unq41DtfA",
+        "snippet": {
+          "publishedAt": "2026-07-21T07:43:52Z",
+          "channelId": "UChdcIvUsRkGUN0uMtLnGlrw",
+          "title": "Выборы в Курултай. Часть 2. НПК, ОСДП, Байтақ и ӘДІЛЕТ",
+          "description": "Это вторая часть выпуска про политические партии, которые баллотируются в Курултай. В ней расскажу про 4 партии:  Народная партия Казахстана, Общенациональная социал-демократическая партия, партия \"Байтақ\" и \"ӘДІЛЕТ\"\n\nДля тех, кто хочет поддержать канал: https://pay.kaspi.kz/pay/egstrdif\n\n00:00 - Начало\n00:55 - НПК\n46:09 - ОСДП\n1:15:30 - Байтақ\n1:52:40 - ӘДІЛЕТ",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/M9unq41DtfA/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/M9unq41DtfA/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/M9unq41DtfA/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/M9unq41DtfA/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/M9unq41DtfA/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ОБОЖАЮ",
+          "tags": [
+            "выборы в курултай",
+            "курултай",
+            "депутаты казахстана",
+            "партии казахстана",
+            "НПК",
+            "ОСПД",
+            "Байтак",
+            "Адилет",
+            "ӘДІЛЕТ"
+          ],
+          "categoryId": "22",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Выборы в Курултай. Часть 2. НПК, ОСДП, Байтақ и ӘДІЛЕТ",
+            "description": "Это вторая часть выпуска про политические партии, которые баллотируются в Курултай. В ней расскажу про 4 партии:  Народная партия Казахстана, Общенациональная социал-демократическая партия, партия \"Байтақ\" и \"ӘДІЛЕТ\"\n\nДля тех, кто хочет поддержать канал: https://pay.kaspi.kz/pay/egstrdif\n\n00:00 - Начало\n00:55 - НПК\n46:09 - ОСДП\n1:15:30 - Байтақ\n1:52:40 - ӘДІЛЕТ"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT2H22M19S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "130421",
+          "likeCount": "3935",
+          "favoriteCount": "0",
+          "commentCount": "1468"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"1280\" height=\"720\" src=\"https://www.youtube.com/embed/M9unq41DtfA\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "1280"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "fLQBTmU2kXnlKUhgXnrv0BY_Deo",
+        "id": "R5CL_4mNYWA",
+        "snippet": {
+          "publishedAt": "2026-10-11T06:40:52Z",
+          "channelId": "UChdcIvUsRkGUN0uMtLnGlrw",
+          "title": "Кок-Жайляу и Бутаковка. Что происходит в алматинских горах",
+          "description": "Поддержать донатами https://pay.kaspi.kz/pay/egstrdif\n\nСаундтрек: Dudeontheguitar - Search\n\n00:00 - Начало\n01:40 - История проекта Кок-Жайляу\n02:16 - Поднимаемся на Кок-Жайляу\n07:21 - Аким Алматы Дархан Сатыбалды\n09:58 - Эксперты\n15:19 - Что с проектом и экспертизой?\n15:47 - Скандальная аудиозапись с акимата\n21:34 - Когда будет интервью с акимом\n22:52 - Разговор с замакима и главой Kazakh Tourism Development \n26:05 - Общественные слушания\n26:44 - Алматинцы против\n32:17 - Специалист по животным\n36:35 - Подниаемся на Кок-Жайляу дальше\n37:22 - Электростанция\n40:23 - Туристы\n42:07 - Вскопанная дорога\n43:37 - Иностранные туристы\n45:00 - Алматинцы\n45:53 - Что происходит\n46:52 - Донаты\n47:10 - Речка\n47:35 - Туристы\n49:49 - Дошли до Кок-Жайляу\n53:25 - Как мы спускались\n53:46 - Бутаковка",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/R5CL_4mNYWA/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/R5CL_4mNYWA/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/R5CL_4mNYWA/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/R5CL_4mNYWA/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/R5CL_4mNYWA/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ОБОЖАЮ",
+          "tags": [
+            "кок-жайляу",
+            "бутаковка",
+            "алматы",
+            "горы алматы",
+            "строительство кок-жайляу",
+            "Көк-Жайлау",
+            "дархан сатыбалды",
+            "алматинский горный кластер",
+            "almaty superski"
+          ],
+          "categoryId": "22",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Кок-Жайляу и Бутаковка. Что происходит в алматинских горах",
+            "description": "Поддержать донатами https://pay.kaspi.kz/pay/egstrdif\n\nСаундтрек: Dudeontheguitar - Search\n\n00:00 - Начало\n01:40 - История проекта Кок-Жайляу\n02:16 - Поднимаемся на Кок-Жайляу\n07:21 - Аким Алматы Дархан Сатыбалды\n09:58 - Эксперты\n15:19 - Что с проектом и экспертизой?\n15:47 - Скандальная аудиозапись с акимата\n21:34 - Когда будет интервью с акимом\n22:52 - Разговор с замакима и главой Kazakh Tourism Development \n26:05 - Общественные слушания\n26:44 - Алматинцы против\n32:17 - Специалист по животным\n36:35 - Подниаемся на Кок-Жайляу дальше\n37:22 - Электростанция\n40:23 - Туристы\n42:07 - Вскопанная дорога\n43:37 - Иностранные туристы\n45:00 - Алматинцы\n45:53 - Что происходит\n46:52 - Донаты\n47:10 - Речка\n47:35 - Туристы\n49:49 - Дошли до Кок-Жайляу\n53:25 - Как мы спускались\n53:46 - Бутаковка"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT1H44S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "320998",
+          "likeCount": "8885",
+          "favoriteCount": "0",
+          "commentCount": "2142"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"1280\" height=\"720\" src=\"https://www.youtube.com/embed/R5CL_4mNYWA\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "1280"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "hJSGAOuj-KhTZcSUGTSfwX6VXjE",
+        "id": "bjzvaHFMtYI",
+        "snippet": {
+          "publishedAt": "2026-07-03T11:31:18Z",
+          "channelId": "UChdcIvUsRkGUN0uMtLnGlrw",
+          "title": "Что дальше?",
+          "description": "Поддержать донатами https://pay.kaspi.kz/pay/egstrdif",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/bjzvaHFMtYI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/bjzvaHFMtYI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/bjzvaHFMtYI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/bjzvaHFMtYI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/bjzvaHFMtYI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ОБОЖАЮ",
+          "categoryId": "22",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Что дальше?",
+            "description": "Поддержать донатами https://pay.kaspi.kz/pay/egstrdif"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT4M1S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "121528",
+          "likeCount": "10767",
+          "favoriteCount": "0",
+          "commentCount": "1092"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"1280\" height=\"720\" src=\"https://www.youtube.com/embed/bjzvaHFMtYI\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "1280"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "DAftXjOajp-Z_xnc-p4vHnZUAIQ",
+        "id": "it2Mm8WCPYw",
+        "snippet": {
+          "publishedAt": "2025-12-14T12:03:24Z",
+          "channelId": "UChdcIvUsRkGUN0uMtLnGlrw",
+          "title": "Жаркент и Хоргос. Приграничные города.",
+          "description": "Тут дешёвые авиабилеты и новости о рейсах: https://t.me/+yFxBetqiqJc3ZTky\n\nАрзан ұшақ билеттері мен рейстер туралы жаңалықтар осында:\nhttps://t.me/+yFxBetqiqJc3ZTky\n\n00:00 - Начало\n01:03 - Чем встречает Жаркент\n04:09 - Новостройки Жаркента\n09:42 - Газификация\n10:11 - Истории афганца\n14:52 - Коррупция на границе\n21:33 - Роналду, Месси, Хабиб и Джеки Чан\n21:51 - Китайская мечеть\n24:18 - Проблемы местных жителей\n30:34 - Едем в Китай\n32:09 - Город Хоргос\n35:37 - Реклама\n36:25 - Идем во двор\n39:11 - Как живет казахи в Китае?\n44:25 - Асхат мал!\n44:41 - Автомобили\n45:28 - Уборщицы\n45:58 - Местная речка\n46:18 - Казахская музыка\n46:39 - Еще один двор в Хоргосе\n48:24 - Гелик полицеский\n48:33 - Брусчатка\n48:55 - Цены на жильё\n50:08 - Часовой пояс\n50:34 - Мало людей\n51:10 - Акимат Жаркента",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/it2Mm8WCPYw/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/it2Mm8WCPYw/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/it2Mm8WCPYw/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/it2Mm8WCPYw/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/it2Mm8WCPYw/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ОБОЖАЮ",
+          "tags": [
+            "жаркент",
+            "хоргос",
+            "город хоргос",
+            "казахстан",
+            "китай",
+            "граница",
+            "гаджи гаджиев",
+            "таможня",
+            "коррупция на таможне",
+            "казахи в китае"
+          ],
+          "categoryId": "22",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Жаркент и Хоргос. Приграничные города.",
+            "description": "Тут дешёвые авиабилеты и новости о рейсах: https://t.me/+yFxBetqiqJc3ZTky\n\nАрзан ұшақ билеттері мен рейстер туралы жаңалықтар осында:\nhttps://t.me/+yFxBetqiqJc3ZTky\n\n00:00 - Начало\n01:03 - Чем встречает Жаркент\n04:09 - Новостройки Жаркента\n09:42 - Газификация\n10:11 - Истории афганца\n14:52 - Коррупция на границе\n21:33 - Роналду, Месси, Хабиб и Джеки Чан\n21:51 - Китайская мечеть\n24:18 - Проблемы местных жителей\n30:34 - Едем в Китай\n32:09 - Город Хоргос\n35:37 - Реклама\n36:25 - Идем во двор\n39:11 - Как живет казахи в Китае?\n44:25 - Асхат мал!\n44:41 - Автомобили\n45:28 - Уборщицы\n45:58 - Местная речка\n46:18 - Казахская музыка\n46:39 - Еще один двор в Хоргосе\n48:24 - Гелик полицеский\n48:33 - Брусчатка\n48:55 - Цены на жильё\n50:08 - Часовой пояс\n50:34 - Мало людей\n51:10 - Акимат Жаркента"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT1H42S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "330456",
+          "likeCount": "6523",
+          "favoriteCount": "0",
+          "commentCount": "1807"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"1280\" height=\"720\" src=\"https://www.youtube.com/embed/it2Mm8WCPYw\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "1280"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "5mikPLk1Q08u4mVjJwwjFawkOeY",
+        "id": "nS4wdssZ8i4",
+        "snippet": {
+          "publishedAt": "2026-07-14T14:13:02Z",
+          "channelId": "UChdcIvUsRkGUN0uMtLnGlrw",
+          "title": "Выборы в Курултай. Часть 1. Respublica, Ақ жол и Ауыл",
+          "description": "Спасибо всем, кто нас поддержал. Как и обещал, снял выпуски про наши политические партии, которые баллотируются в Курултай. Это первая часть. В ней расскажу про 3 партии: Respublica, ДПК \"Ақ жол\" и Ауыл. \n\nДля тех, кто хочет поддержать канал: https://pay.kaspi.kz/pay/egstrdif\n\n00:00 - Начало\n01:30 - Respublica\n36:16 - Ак жол\n1:19:28 - Ауыл",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/nS4wdssZ8i4/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/nS4wdssZ8i4/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/nS4wdssZ8i4/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/nS4wdssZ8i4/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/nS4wdssZ8i4/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "ОБОЖАЮ",
+          "tags": [
+            "выборы в курултай",
+            "политические партии",
+            "партии казахстана",
+            "выборы депутатов",
+            "депутаты парламента",
+            "Respublica",
+            "партия республика",
+            "партия акжол",
+            "партия ауыл"
+          ],
+          "categoryId": "22",
+          "liveBroadcastContent": "none",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Выборы в Курултай. Часть 1. Respublica, Ақ жол и Ауыл",
+            "description": "Спасибо всем, кто нас поддержал. Как и обещал, снял выпуски про наши политические партии, которые баллотируются в Курултай. Это первая часть. В ней расскажу про 3 партии: Respublica, ДПК \"Ақ жол\" и Ауыл. \n\nДля тех, кто хочет поддержать канал: https://pay.kaspi.kz/pay/egstrdif\n\n00:00 - Начало\n01:30 - Respublica\n36:16 - Ак жол\n1:19:28 - Ауыл"
+          },
+          "defaultAudioLanguage": "ru"
+        },
+        "contentDetails": {
+          "duration": "PT1H59M5S",
+          "dimension": "2d",
+          "definition": "hd",
+          "caption": "false",
+          "licensedContent": false,
+          "contentRating": {},
+          "projection": "rectangular"
+        },
+        "statistics": {
+          "viewCount": "173327",
+          "likeCount": "6358",
+          "favoriteCount": "0",
+          "commentCount": "2305"
+        },
+        "player": {
+          "embedHtml": "<iframe width=\"1280\" height=\"720\" src=\"https://www.youtube.com/embed/nS4wdssZ8i4\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "embedHeight": "720",
+          "embedWidth": "1280"
+        }
+      }
+    ],
+    "pageInfo": {
+      "totalResults": 6,
+      "resultsPerPage": 6
+    }
+  }
+}

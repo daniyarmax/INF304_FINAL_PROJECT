@@ -1,9 +1,13 @@
 # What Makes YouTube Videos Popular in Kazakhstan?
 ### A Comparative Analysis of Kazakh- and Russian-Language Content — INF304 Final Project (topic E1)
 
-This project collects its own data from the official YouTube Data API v3. It covers about 55 Kazakhstan-based channels and a random sample of up to 30 videos per channel from the last 12 months. The same videos are re-measured every day, and the data is combined with the Kazakhstan public-holiday calendar. The analysis looks at which video and channel characteristics are associated with views.
+This project collects its own data from the official YouTube Data API v3. It covers 24 Kazakhstan-based channels across 6 content categories (sport, comedy, podcast, show, series, politics) and a random sample of up to 30 videos per channel from the last 12 months. The same videos are re-measured every day, and the data is combined with the Kazakhstan public-holiday calendar. The analysis looks at which video and channel characteristics are associated with views.
 
-> **Status (2026-11-08):** the foundation, the collection code and the holiday source are in place. YouTube collection is waiting for an API key. See `docs/requirements_checklist.md`.
+> **Status (2026-12-12):** collection, cleaning, wrangling, visualisation, aggregation and
+> modelling are all done on real data — 610 videos, 24 channels. The daily snapshot cron is
+> running (started today) toward the 14–21 day time-series requirement. See
+> `docs/requirements_checklist.md` for the full item-by-item status, and
+> **`docs/documentation.md` for a detailed technical walkthrough of every script and module.**
 
 ## Project structure
 
@@ -14,16 +18,20 @@ collection/      collection scripts (submitted as required)
   collect_videos.py     sample videos per channel → videos (+ first snapshot)
   collect_snapshots.py  daily statistics → video_snapshots (append-only)
   collect_holidays.py   Kazakhstan holidays (second source)
-src/             shared code: utils, database, youtube_client, language_detection, video_format
+src/             shared code: utils, database, youtube_client, language_detection, video_format,
+                 cleaning.py (step 3: types/missing/dupes/PII/outliers/units/language),
+                 wrangling.py (step 4: merge with holidays, reshape snapshots)
 data/raw/        untouched API responses (JSON), never modified
 data/interim/    intermediate files (channel resolution audit, collection window, holidays)
-data/clean/      cleaned datasets used by the analysis
+data/clean/      videos_clean, channels_clean, videos_with_holidays, snapshots_wide (CSV)
 database/        youtube.db (SQLite)
-analysis.ipynb   main notebook (runs top to bottom)
-reports/         report.pdf, slides.pdf, figures/
-docs/            requirements checklist, methodology, data dictionary, cleaning log
+analysis.ipynb   main notebook (runs top to bottom; visualisation, aggregation, modelling)
+reports/         report.pdf, slides.pdf, figures/ (9 charts produced by the notebook)
+docs/            documentation.md (detailed technical reference, start here for the code),
+                 methodology.md, requirements_checklist.md, data_dictionary.csv,
+                 cleaning_log.csv, wrangling_log.csv, defence_script.md
 tests/           offline unit tests (fixtures are test-only, never used as data)
-scripts/         daily snapshot runner + macOS launchd job
+scripts/         build_data_dictionary.py, daily snapshot runner + macOS launchd job
 ```
 
 ## Setup
@@ -67,7 +75,19 @@ cp scripts/kz.inf304.snapshot.plist ~/Library/LaunchAgents/
 launchctl load ~/Library/LaunchAgents/kz.inf304.snapshot.plist   # runs daily at 10:00
 ```
 
-Quota estimate: channels ≈ 70 units, playlist listing ≈ 1–400 units per channel, video details ≈ 1 unit per 50 videos, daily snapshot ≈ 30 units. The full run fits in one or two days of the free 10,000-unit quota.
+Quota estimate: channels ≈ 25-70 units, playlist listing ≈ 1-400 units per channel, video details ≈ 1 unit per 50 videos, daily snapshot ≈ 15-30 units. A full run with 24 channels and 610 videos has used 161 units total so far — well inside the free 10,000-unit daily quota.
+
+## Cleaning, wrangling and analysis
+
+```bash
+.venv/bin/python -m src.cleaning                    # -> data/clean/{videos,channels}_clean.csv
+.venv/bin/python -m src.wrangling                   # -> data/clean/videos_with_holidays.csv, snapshots_wide.csv
+.venv/bin/python -m scripts.build_data_dictionary   # -> docs/data_dictionary.csv
+
+.venv/bin/jupyter nbconvert --to notebook --execute --inplace analysis.ipynb
+```
+
+See `docs/documentation.md` for exactly what each step does and why.
 
 ## Ethics in brief
 

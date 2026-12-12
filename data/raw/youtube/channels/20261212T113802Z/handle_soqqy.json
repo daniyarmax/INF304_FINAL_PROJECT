@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@soqqy"
+    },
+    "requested_at": "2026-12-12T11:38:03Z",
+    "run_id": "20261212T113802Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "PEh9WePOXncANJQZodQToKSi0VE",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "gmi5pYWBKOMNqpLe4sLv2-8bKck",
+        "id": "UCUPva0h_UhAKF1DbPB_QL_A",
+        "snippet": {
+          "title": "Соққы және гол!",
+          "description": "«Соққы және гол!» – ресми лицензиясы бар спорт порталының Youtube-тегі арнасы. Сайт: https://soqqy.kz\n\n«Соққы және гол!» спорт порталы 23.07.2024 Мәдениет және ақпарат министрі берген № KZ84VPY00097457 лицензиясының негізінде жұмыс істейді.\n\nРеклама – t.me/alimjanasqar\nПочта — fortix.kz@mail.ru",
+          "customUrl": "@soqqy",
+          "publishedAt": "2020-01-17T15:55:46.494778Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/zsx9TruGRXGdVssH1gz5k1X30IRB6Y_xCvOGQUJ0G9FPdmNkiTnFuRnZidT59zRJSZcS7tkauw=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/zsx9TruGRXGdVssH1gz5k1X30IRB6Y_xCvOGQUJ0G9FPdmNkiTnFuRnZidT59zRJSZcS7tkauw=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/zsx9TruGRXGdVssH1gz5k1X30IRB6Y_xCvOGQUJ0G9FPdmNkiTnFuRnZidT59zRJSZcS7tkauw=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "Соққы және гол!",
+            "description": "«Соққы және гол!» – ресми лицензиясы бар спорт порталының Youtube-тегі арнасы. Сайт: https://soqqy.kz\n\n«Соққы және гол!» спорт порталы 23.07.2024 Мәдениет және ақпарат министрі берген № KZ84VPY00097457 лицензиясының негізінде жұмыс істейді.\n\nРеклама – t.me/alimjanasqar\nПочта — fortix.kz@mail.ru"
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUUPva0h_UhAKF1DbPB_QL_A"
+          }
+        },
+        "statistics": {
+          "viewCount": "12449421",
+          "subscriberCount": "111000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "484"
+        }
+      }
+    ]
+  }
+}

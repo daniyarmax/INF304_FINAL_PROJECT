@@ -1,0 +1,572 @@
+{
+  "_request": {
+    "endpoint": "videos",
+    "params": {
+      "part": "statistics",
+      "id": "kK5jClTZMs0,kPDR4zNqjMA,kVHJ2n5yg-c,k_KABfw1vEY,knB1VbBmHEY,koLULk011B0,kwG62OCVK8k,l-nbbaB3URs,l21Y_4GZ3zg,l7sLh2WJAtg,l8emqSzKT8M,lEXnkKZsqKg,lMXelSlxdQ8,loH8wcwXokU,m0zUL06gqDQ,m2l6QKLYeUM,m9_QYSSleEE,mFNnkXspItY,mKbwd6zDAuA,mKgrWHnBS7M,mSD363qk4iQ,mT5PxtwHJhg,m_Lc71ctZts,mcd-iwIdO3Q,mryPU-lwK68,mu4rRvG6IKM,mytcvgdovMA,mzacTEQS5Hs,n-4oykC-X8M,n-gLsNmzKVo,nOJkCbtsw4s,nS4wdssZ8i4,nWoHUT569Y0,n_Ltt3JUqoE,n_jMsL8GmE0,naFftB1HvSo,nqhcVM8GKM4,nr_zhPYdas8,nwfmSB6F9oY,nyy_heegR9Q,oJfAj4yu9ms,oeXVeteWEus,okbn446Lut8,old0dHVjllU,on430kuLuaM,oxXOPCxZvXE,p2DL5f9-PCU,p2OHsbLlvrc,p2meAK-9Avw,p8qBfSQ3nN4",
+      "maxResults": 50
+    },
+    "requested_at": "2026-12-12T11:45:21Z",
+    "run_id": "20261212T114512Z"
+  },
+  "response": {
+    "kind": "youtube#videoListResponse",
+    "etag": "CA83foPEYmePxTOOK5Z0Y5RIDhw",
+    "items": [
+      {
+        "kind": "youtube#video",
+        "etag": "7wJtG7M1a4x8xPTCbFTZj8wr1II",
+        "id": "kK5jClTZMs0",
+        "statistics": {
+          "viewCount": "3212",
+          "likeCount": "205",
+          "favoriteCount": "0",
+          "commentCount": "11"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "pSaNJTaMOFHybF1CXEzq_hY_Mnk",
+        "id": "kPDR4zNqjMA",
+        "statistics": {
+          "viewCount": "32500",
+          "likeCount": "606",
+          "favoriteCount": "0",
+          "commentCount": "6"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "cGMzyiKs_XnnF88sL1S5uZzBOtE",
+        "id": "kVHJ2n5yg-c",
+        "statistics": {
+          "viewCount": "11183",
+          "likeCount": "181",
+          "favoriteCount": "0",
+          "commentCount": "2"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "SZNjWRfn2WPJRLTHJTchRB6NvL0",
+        "id": "k_KABfw1vEY",
+        "statistics": {
+          "viewCount": "153110",
+          "likeCount": "4602",
+          "favoriteCount": "0",
+          "commentCount": "62"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "XmNArmjp32XyfCOgJATzIDhb12Q",
+        "id": "knB1VbBmHEY",
+        "statistics": {
+          "viewCount": "4617",
+          "likeCount": "120",
+          "favoriteCount": "0",
+          "commentCount": "0"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "xHdgJEMo2sIQW6C6twXq-Bch6L0",
+        "id": "koLULk011B0",
+        "statistics": {
+          "viewCount": "245878",
+          "likeCount": "4144",
+          "favoriteCount": "0",
+          "commentCount": "448"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "uqQFQl7C1k9TP-xNMKoqpju2etM",
+        "id": "kwG62OCVK8k",
+        "statistics": {
+          "viewCount": "20963",
+          "likeCount": "319",
+          "favoriteCount": "0",
+          "commentCount": "14"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "j7KDebKbqrMVcpu3JY55Y1oLvO4",
+        "id": "l-nbbaB3URs",
+        "statistics": {
+          "viewCount": "116067",
+          "likeCount": "1100",
+          "favoriteCount": "0",
+          "commentCount": "237"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "YVBOmXuyb-zfJMLo22V9e4fV81M",
+        "id": "l21Y_4GZ3zg",
+        "statistics": {
+          "viewCount": "205141",
+          "likeCount": "3221",
+          "favoriteCount": "0",
+          "commentCount": "133"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "IZ2lgZuZJIP9E_iwJ3QsRSmO9cY",
+        "id": "l7sLh2WJAtg",
+        "statistics": {
+          "viewCount": "826456",
+          "likeCount": "10969",
+          "favoriteCount": "0",
+          "commentCount": "567"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "F5ghlOdvx8zfT3X1LoWwk1iq8vU",
+        "id": "l8emqSzKT8M",
+        "statistics": {
+          "viewCount": "1264867",
+          "likeCount": "18998",
+          "favoriteCount": "0",
+          "commentCount": "782"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "_fz3NDEftITjvxzhNa9V4EgG0YY",
+        "id": "lEXnkKZsqKg",
+        "statistics": {
+          "viewCount": "20165",
+          "likeCount": "467",
+          "favoriteCount": "0",
+          "commentCount": "21"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "xQvbDDeL52QFDp291DDOcDYpXvs",
+        "id": "lMXelSlxdQ8",
+        "statistics": {
+          "viewCount": "22510",
+          "likeCount": "396",
+          "favoriteCount": "0",
+          "commentCount": "25"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "mmyAzPwq-MRxuw21XHTy2txnaGs",
+        "id": "loH8wcwXokU",
+        "statistics": {
+          "viewCount": "100945",
+          "likeCount": "1322",
+          "favoriteCount": "0",
+          "commentCount": "13"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "WRUu1bvKGhBce20WR0QvY9LdZik",
+        "id": "m0zUL06gqDQ",
+        "statistics": {
+          "viewCount": "417863",
+          "likeCount": "6296",
+          "favoriteCount": "0",
+          "commentCount": "397"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "yx7fxJGXoFJgbAVrzQ2tQTzqag8",
+        "id": "m2l6QKLYeUM",
+        "statistics": {
+          "viewCount": "11006",
+          "likeCount": "502",
+          "favoriteCount": "0",
+          "commentCount": "78"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "7j1kGDn_oEbVZJG1Ss7De0yGfWU",
+        "id": "m9_QYSSleEE",
+        "statistics": {
+          "viewCount": "1270",
+          "likeCount": "119",
+          "favoriteCount": "0",
+          "commentCount": "2"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "yjRKg2b1_zK1mRST6kl1UgBzqGw",
+        "id": "mFNnkXspItY",
+        "statistics": {
+          "viewCount": "23500",
+          "likeCount": "352",
+          "favoriteCount": "0",
+          "commentCount": "11"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "m4k2JEKCuTqU8FVBXt8Z9v_MD5s",
+        "id": "mKbwd6zDAuA",
+        "statistics": {
+          "viewCount": "1876",
+          "likeCount": "44",
+          "favoriteCount": "0",
+          "commentCount": "2"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "a5PmENky70hZHjeprUU2W7sKW3c",
+        "id": "mKgrWHnBS7M",
+        "statistics": {
+          "viewCount": "38423",
+          "likeCount": "188",
+          "favoriteCount": "0",
+          "commentCount": "23"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "RD3b_oIX171C5aH7qH6uEFUAixo",
+        "id": "mSD363qk4iQ",
+        "statistics": {
+          "viewCount": "15448",
+          "likeCount": "130",
+          "favoriteCount": "0",
+          "commentCount": "2"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "Is4fKeJ7zZc1oyEg_aPbawtzGys",
+        "id": "mT5PxtwHJhg",
+        "statistics": {
+          "viewCount": "73723",
+          "likeCount": "1957",
+          "favoriteCount": "0",
+          "commentCount": "19"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "mgXEarf8otdq0d2fuksREEXx1cs",
+        "id": "m_Lc71ctZts",
+        "statistics": {
+          "viewCount": "226206",
+          "likeCount": "5009",
+          "favoriteCount": "0",
+          "commentCount": "130"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "09LXGmTHbrlqV_l5XeikmaFcxeM",
+        "id": "mcd-iwIdO3Q",
+        "statistics": {
+          "viewCount": "26771",
+          "likeCount": "1000",
+          "favoriteCount": "0",
+          "commentCount": "297"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "12NjxdbE626AA_ViR1MdaWT5NI0",
+        "id": "mryPU-lwK68",
+        "statistics": {
+          "viewCount": "568",
+          "likeCount": "10",
+          "favoriteCount": "0",
+          "commentCount": "0"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "2AD71s2OsQUMxf7WIMQT_79K9Ho",
+        "id": "mu4rRvG6IKM",
+        "statistics": {
+          "viewCount": "41821",
+          "likeCount": "173",
+          "favoriteCount": "0",
+          "commentCount": "15"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "tlnmU1BsBFUf2HscT6OMNRadMRg",
+        "id": "mytcvgdovMA",
+        "statistics": {
+          "viewCount": "35936",
+          "likeCount": "1021",
+          "favoriteCount": "0",
+          "commentCount": "77"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "k6Cb_AqonIxXSEvlfNRBHn9wGAQ",
+        "id": "mzacTEQS5Hs",
+        "statistics": {
+          "viewCount": "262404",
+          "likeCount": "7251",
+          "favoriteCount": "0",
+          "commentCount": "654"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "7uAnUB9O01zxIthx_Zx1KxG0muc",
+        "id": "n-4oykC-X8M",
+        "statistics": {
+          "viewCount": "4997",
+          "likeCount": "104",
+          "favoriteCount": "0",
+          "commentCount": "8"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "nzWV5jljuXtjegqmh9IwLsh-xtk",
+        "id": "n-gLsNmzKVo",
+        "statistics": {
+          "viewCount": "869170",
+          "likeCount": "11338",
+          "favoriteCount": "0",
+          "commentCount": "1567"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "bgBrWmudheZ4sAO1arNd-jJEXaA",
+        "id": "nOJkCbtsw4s",
+        "statistics": {
+          "viewCount": "948797",
+          "likeCount": "12436",
+          "favoriteCount": "0",
+          "commentCount": "530"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "zcyRxDHRZLTT9Ibf8u2XnF38Ie0",
+        "id": "nS4wdssZ8i4",
+        "statistics": {
+          "viewCount": "173327",
+          "likeCount": "6358",
+          "favoriteCount": "0",
+          "commentCount": "2305"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "ty0nfS58lkfnb4KivYjFKRDKdPI",
+        "id": "nWoHUT569Y0",
+        "statistics": {
+          "viewCount": "16816",
+          "likeCount": "441",
+          "favoriteCount": "0",
+          "commentCount": "50"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "avpqy7K4OvO9Q9uYn2qCb-LhomQ",
+        "id": "n_Ltt3JUqoE",
+        "statistics": {
+          "viewCount": "34658",
+          "likeCount": "375",
+          "favoriteCount": "0",
+          "commentCount": "0"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "5Ndk14q2TXVqZ-co68WOTrBaY24",
+        "id": "n_jMsL8GmE0",
+        "statistics": {
+          "viewCount": "5235",
+          "likeCount": "126",
+          "favoriteCount": "0",
+          "commentCount": "12"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "g4ydgbGfps6jB0ZEO45G5xbefRY",
+        "id": "naFftB1HvSo",
+        "statistics": {
+          "viewCount": "13664",
+          "likeCount": "165",
+          "favoriteCount": "0",
+          "commentCount": "11"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "4ApwSYoTYXfzr4tF0kIx0UPj-5A",
+        "id": "nqhcVM8GKM4",
+        "statistics": {
+          "viewCount": "51539",
+          "likeCount": "1008",
+          "favoriteCount": "0",
+          "commentCount": "36"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "URSKH88vO_CgfLwkXNNB7UJwMfo",
+        "id": "nr_zhPYdas8",
+        "statistics": {
+          "viewCount": "542499",
+          "likeCount": "16787",
+          "favoriteCount": "0",
+          "commentCount": "76"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "Qno2ny6eE_x3PETawYLUAWpvG8s",
+        "id": "nwfmSB6F9oY",
+        "statistics": {
+          "viewCount": "25190",
+          "likeCount": "732",
+          "favoriteCount": "0",
+          "commentCount": "4"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "-1ww5HcrsYr1JaZLotqxNF_qBzA",
+        "id": "nyy_heegR9Q",
+        "statistics": {
+          "viewCount": "836108",
+          "likeCount": "14249",
+          "favoriteCount": "0",
+          "commentCount": "857"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "yWsWUPZvw2zlnQNJgVQ8-ZIkO8A",
+        "id": "oJfAj4yu9ms",
+        "statistics": {
+          "viewCount": "15533",
+          "likeCount": "487",
+          "favoriteCount": "0",
+          "commentCount": "114"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "0WEUifccIR04U6p2yi-FZBGvDvQ",
+        "id": "oeXVeteWEus",
+        "statistics": {
+          "viewCount": "19538",
+          "likeCount": "359",
+          "favoriteCount": "0",
+          "commentCount": "3"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "tRE5-aoTZYooxsVB91JT7-qxvTI",
+        "id": "okbn446Lut8",
+        "statistics": {
+          "viewCount": "4498",
+          "likeCount": "237",
+          "favoriteCount": "0",
+          "commentCount": "10"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "7QCtzKkEAnwsUVoU_Fv2A3Ge8MU",
+        "id": "old0dHVjllU",
+        "statistics": {
+          "viewCount": "1859",
+          "likeCount": "59",
+          "favoriteCount": "0",
+          "commentCount": "1"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "-Iz2DxpvkJ4iopyevYz73rRmMeo",
+        "id": "on430kuLuaM",
+        "statistics": {
+          "viewCount": "380197",
+          "likeCount": "6760",
+          "favoriteCount": "0",
+          "commentCount": "762"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "o6_YBaMoQlSWWW3xBfuXRb_qOC8",
+        "id": "oxXOPCxZvXE",
+        "statistics": {
+          "viewCount": "144872",
+          "likeCount": "4111",
+          "favoriteCount": "0",
+          "commentCount": "686"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "CRCXwRaEJoKUYvnP7VL8nkZoVyo",
+        "id": "p2DL5f9-PCU",
+        "statistics": {
+          "viewCount": "7189",
+          "likeCount": "53",
+          "favoriteCount": "0",
+          "commentCount": "3"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "CxKICxh4PfaK-i8ia-0hts935oE",
+        "id": "p2OHsbLlvrc",
+        "statistics": {
+          "viewCount": "183679",
+          "likeCount": "3645",
+          "favoriteCount": "0",
+          "commentCount": "201"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "m9zdXzCZIqj1AiYfT7Ol_R2Fee0",
+        "id": "p2meAK-9Avw",
+        "statistics": {
+          "viewCount": "50365",
+          "likeCount": "881",
+          "favoriteCount": "0",
+          "commentCount": "3"
+        }
+      },
+      {
+        "kind": "youtube#video",
+        "etag": "BwIGlCbbg6t2x-w28ZKUlQilm1w",
+        "id": "p8qBfSQ3nN4",
+        "statistics": {
+          "viewCount": "1222",
+          "likeCount": "12",
+          "favoriteCount": "0",
+          "commentCount": "0"
+        }
+      }
+    ],
+    "pageInfo": {
+      "totalResults": 50,
+      "resultsPerPage": 50
+    }
+  }
+}

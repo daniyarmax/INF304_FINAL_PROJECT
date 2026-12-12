@@ -1,0 +1,65 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@ntkseries"
+    },
+    "requested_at": "2026-12-12T11:38:19Z",
+    "run_id": "20261212T113802Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "ZQOPw0ombGn_CEORWwLzFptFkbY",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "NLswAHBloTME99V-fuGVghzZbi4",
+        "id": "UCtMm8FBr6_o0ijvCYrkQFVQ",
+        "snippet": {
+          "title": "НТК Сериалы",
+          "description": "НТК - лучший развлекательный телеканал Казахстана!\nНТК телеарнасынан 13 қазаннан бастап, жұмыс күндері 18:00-де көре аласыздар!\n",
+          "customUrl": "@ntkseries",
+          "publishedAt": "2023-09-18T16:50:04.672683Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/LBxtq06oEQNZXTaJjmXwpvI0h4PByGVU-QWne7SLGu0409fOjBXC6BCH00waY4EU3Ol8Uj6dHgo=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/LBxtq06oEQNZXTaJjmXwpvI0h4PByGVU-QWne7SLGu0409fOjBXC6BCH00waY4EU3Ol8Uj6dHgo=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/LBxtq06oEQNZXTaJjmXwpvI0h4PByGVU-QWne7SLGu0409fOjBXC6BCH00waY4EU3Ol8Uj6dHgo=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "НТК Сериалы",
+            "description": "НТК - лучший развлекательный телеканал Казахстана!\nНТК телеарнасынан 13 қазаннан бастап, жұмыс күндері 18:00-де көре аласыздар!\n"
+          }
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUtMm8FBr6_o0ijvCYrkQFVQ"
+          }
+        },
+        "statistics": {
+          "viewCount": "74786828",
+          "subscriberCount": "533000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "56"
+        }
+      }
+    ]
+  }
+}

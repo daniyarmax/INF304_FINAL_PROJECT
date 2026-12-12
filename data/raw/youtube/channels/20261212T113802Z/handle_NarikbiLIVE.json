@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@NarikbiLIVE"
+    },
+    "requested_at": "2026-12-12T11:38:14Z",
+    "run_id": "20261212T113802Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "Mju0DngnR1m7zE-_BxJULiqkGmY",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "Nsi112t19cnepe8MpEmEYKYsif8",
+        "id": "UCjy4dr7SjolfABB5PC1aNrA",
+        "snippet": {
+          "title": "Narikbi LIVE",
+          "description": "Кәсіби және рухани даму жайлы подкаст",
+          "customUrl": "@narikbilive",
+          "publishedAt": "2021-10-01T15:14:26.770505Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/tzgtpQQZhWdRctFJq05JShM99p8bRDR7l53vSaycjEB6lnOFw-yBFMHUGidyTcXLDxChQpRw=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/tzgtpQQZhWdRctFJq05JShM99p8bRDR7l53vSaycjEB6lnOFw-yBFMHUGidyTcXLDxChQpRw=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/tzgtpQQZhWdRctFJq05JShM99p8bRDR7l53vSaycjEB6lnOFw-yBFMHUGidyTcXLDxChQpRw=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "Narikbi LIVE",
+            "description": "Кәсіби және рухани даму жайлы подкаст"
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUjy4dr7SjolfABB5PC1aNrA"
+          }
+        },
+        "statistics": {
+          "viewCount": "7523425",
+          "subscriberCount": "97700",
+          "hiddenSubscriberCount": false,
+          "videoCount": "370"
+        }
+      }
+    ]
+  }
+}
