@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@newsKTK"
+    },
+    "requested_at": "2026-12-22T07:14:33Z",
+    "run_id": "20261222T071401Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "hPxmjWjL_9N51d7M1R0vmWTb9_k",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "gnoXXxVKFjolXH7nDUPi06IH-6s",
+        "id": "UClkBhzbbWhUxsNqNVwdHZPA",
+        "snippet": {
+          "title": "Жаңалықтар - Новости  //  КТК",
+          "description": "КТК телеарнасының ресми парақшасына қош келдіңіз!\nЖаңалықтар мен жобаларымызды талқылап пікір бөлісейік!\nБізді Facebook, Instagram, VK, TikTok, Telegram желілерінде тауып, соңғы жаңалықтан хабардар болыңыз!\n\nДобро пожаловать на официальную страницу телеканала КТК!\nСледите за нашими новостями и проектами, делитесь своими впечатлениями и мнениями.\nМы в Facebook, Instagram, VK, TikTok, Telegram — будьте в курсе самых свежих событий!\n",
+          "customUrl": "@newsktk",
+          "publishedAt": "2016-07-25T08:53:56Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/GVvv_qV6Jz5Zx1Aq3E0_DOMKHG2_pjtzS6VH3LrlFNBg7JR6bSSW4bPjQ1v6SppTP2YfJw3vDQ=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/GVvv_qV6Jz5Zx1Aq3E0_DOMKHG2_pjtzS6VH3LrlFNBg7JR6bSSW4bPjQ1v6SppTP2YfJw3vDQ=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/GVvv_qV6Jz5Zx1Aq3E0_DOMKHG2_pjtzS6VH3LrlFNBg7JR6bSSW4bPjQ1v6SppTP2YfJw3vDQ=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "Жаңалықтар - Новости  //  КТК",
+            "description": "КТК телеарнасының ресми парақшасына қош келдіңіз!\nЖаңалықтар мен жобаларымызды талқылап пікір бөлісейік!\nБізді Facebook, Instagram, VK, TikTok, Telegram желілерінде тауып, соңғы жаңалықтан хабардар болыңыз!\n\nДобро пожаловать на официальную страницу телеканала КТК!\nСледите за нашими новостями и проектами, делитесь своими впечатлениями и мнениями.\nМы в Facebook, Instagram, VK, TikTok, Telegram — будьте в курсе самых свежих событий!\n"
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUlkBhzbbWhUxsNqNVwdHZPA"
+          }
+        },
+        "statistics": {
+          "viewCount": "879931861",
+          "subscriberCount": "1550000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "48027"
+        }
+      }
+    ]
+  }
+}

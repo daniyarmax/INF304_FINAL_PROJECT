@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@Khabar_TV"
+    },
+    "requested_at": "2026-12-22T07:14:30Z",
+    "run_id": "20261222T071401Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "N3aR4mref9hmEYaETRe69cDy10c",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "F5XKGPpp7gbvS-m2nvHTY8UkoIQ",
+        "id": "UCOBmXp_2O09zqNR5qv2Qr-A",
+        "snippet": {
+          "title": "Khabar TV ",
+          "description": "Официальный канал телеканала Khabar/Хабар-Khabar TV \nШоу, телехикаялар және бағдарламалар/шоу, сериалы и программы!\n\nЕгер Сен «Хабар» телеарнасының эфирінен сүйікті сериалыңның, шоу-бағдарламаңның не телешоуыңның санын өткізіп алсаң, уайымдама! YouTube-арнамыздан жаңа шығарылымдарды онлайн және тегін қарауға мүмкіндігің бар! Телехикаялардың жаңа серияларын көр, телебағдарламаларды өткізіп алма!\n\nЕсли ты пропустил премьерную серию любимого шоу или сериала в эфире телеканала «Хабар», не расстраивайся! Ты всегда найдешь новые серии на нашем YouTube-канале сразу после выхода в эфир и сможешь посмотреть их онлайн совершенно бесплатно.\n\nБайланыс|Контакты: +7 (7172) 757 545, +7 771 11 444 33\n\nСатып алу жөнінде: https://sales.khabar.kz/ru/, e-mail: marketdir@khabar.kz\nДистрибуция: https://sales.khabar.kz/ru/, e-mail: marketdir@khabar.kz\nDistribution: https://sales.khabar.kz/ru\n",
+          "customUrl": "@khabar_tv",
+          "publishedAt": "2016-09-15T05:11:12Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/7a8mPL5-J18FIUCmBdlcwbA7OAPbyQOv1XOZDdzGjzZ_Sq6FyHyfMVuXBToyVLoiVquoSVth5Q=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/7a8mPL5-J18FIUCmBdlcwbA7OAPbyQOv1XOZDdzGjzZ_Sq6FyHyfMVuXBToyVLoiVquoSVth5Q=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/7a8mPL5-J18FIUCmBdlcwbA7OAPbyQOv1XOZDdzGjzZ_Sq6FyHyfMVuXBToyVLoiVquoSVth5Q=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "Khabar TV ",
+            "description": "Официальный канал телеканала Khabar/Хабар-Khabar TV \nШоу, телехикаялар және бағдарламалар/шоу, сериалы и программы!\n\nЕгер Сен «Хабар» телеарнасының эфирінен сүйікті сериалыңның, шоу-бағдарламаңның не телешоуыңның санын өткізіп алсаң, уайымдама! YouTube-арнамыздан жаңа шығарылымдарды онлайн және тегін қарауға мүмкіндігің бар! Телехикаялардың жаңа серияларын көр, телебағдарламаларды өткізіп алма!\n\nЕсли ты пропустил премьерную серию любимого шоу или сериала в эфире телеканала «Хабар», не расстраивайся! Ты всегда найдешь новые серии на нашем YouTube-канале сразу после выхода в эфир и сможешь посмотреть их онлайн совершенно бесплатно.\n\nБайланыс|Контакты: +7 (7172) 757 545, +7 771 11 444 33\n\nСатып алу жөнінде: https://sales.khabar.kz/ru/, e-mail: marketdir@khabar.kz\nДистрибуция: https://sales.khabar.kz/ru/, e-mail: marketdir@khabar.kz\nDistribution: https://sales.khabar.kz/ru\n"
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUOBmXp_2O09zqNR5qv2Qr-A"
+          }
+        },
+        "statistics": {
+          "viewCount": "2663948650",
+          "subscriberCount": "4210000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "33130"
+        }
+      }
+    ]
+  }
+}

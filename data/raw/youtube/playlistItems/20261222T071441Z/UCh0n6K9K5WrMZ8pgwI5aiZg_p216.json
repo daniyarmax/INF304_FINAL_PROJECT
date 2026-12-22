@@ -1,0 +1,475 @@
+{
+  "_request": {
+    "endpoint": "playlistItems",
+    "params": {
+      "part": "contentDetails",
+      "playlistId": "UUh0n6K9K5WrMZ8pgwI5aiZg",
+      "maxResults": 50,
+      "pageToken": "EAAaH1BUOkNMQlVJaEF3TmpWRU1UTXlSRGxFTWpCR09EVXc"
+    },
+    "requested_at": "2026-12-22T07:33:13Z",
+    "run_id": "20261222T071441Z"
+  },
+  "response": {
+    "kind": "youtube#playlistItemListResponse",
+    "etag": "xt-7EJwUSjKR1SWG1A0VruoqHck",
+    "nextPageToken": "EAAaH1BUOkNPSlVJaEEwUVRVeVJUazBOemhDUVRVd09EYzM",
+    "prevPageToken": "EAEaH1BUOkNMQlVJaEF3TmpWRU1UTXlSRGxFTWpCR09EVXc",
+    "items": [
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "UOfK5yT8tIQMsnRWBM-EOmBMv-A",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLkYyakRCUDBxX21J",
+        "contentDetails": {
+          "videoId": "F2jDBP0q_mI",
+          "videoPublishedAt": "2026-05-27T15:17:47Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "riza9TezITiiS0EFn9Utghzj_TE",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLnhtZXBfRFdfSmM4",
+        "contentDetails": {
+          "videoId": "xmep_DW_Jc8",
+          "videoPublishedAt": "2026-05-27T15:15:38Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "-RXy2P3_yYsJDhyalZor8_K6DF8",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLmx1aW1UbnNITnVB",
+        "contentDetails": {
+          "videoId": "luimTnsHNuA",
+          "videoPublishedAt": "2026-05-27T15:14:09Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "FlB_1snyq6Hw5Z5vHlkgIBmTV3U",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLmVIT1haMW5JeGlF",
+        "contentDetails": {
+          "videoId": "eHOXZ1nIxiE",
+          "videoPublishedAt": "2026-05-27T15:12:44Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "vgxdNH1-DGylXDGzkSn5LLJ0H5g",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLlVBMlZQa3Z3ektR",
+        "contentDetails": {
+          "videoId": "UA2VPkvwzKQ",
+          "videoPublishedAt": "2026-05-27T15:10:49Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "1ItEPerRmRtkQpZUZkhPRBxB2N4",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLnhWenU2NHg4QWtB",
+        "contentDetails": {
+          "videoId": "xVzu64x8AkA",
+          "videoPublishedAt": "2026-05-27T15:06:36Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "hWpHuLSwK5MFIHasAem2jXgOE0k",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLnBpTXVKYk1qZFgw",
+        "contentDetails": {
+          "videoId": "piMuJbMjdX0",
+          "videoPublishedAt": "2026-05-27T14:26:27Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "Xx3UJ2vdRrk41HnG1QkoTh2uk6c",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLmZpU25jRGVTY1JJ",
+        "contentDetails": {
+          "videoId": "fiSncDeScRI",
+          "videoPublishedAt": "2026-05-27T14:04:35Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "64odyLl2apuH-G4UX-zzOLGZ6G0",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLmNNR0h5ZlJsN0U4",
+        "contentDetails": {
+          "videoId": "cMGHyfRl7E8",
+          "videoPublishedAt": "2026-05-27T14:01:48Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "HTwWA8H9IXnTm3smuN49eAxWAgE",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLmJfajVGbUY4VmEw",
+        "contentDetails": {
+          "videoId": "b_j5FmF8Va0",
+          "videoPublishedAt": "2026-05-27T14:01:47Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "OsvdaZmbhvjdkMxuLejcOcNxrsM",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLjdxU2dSdllJZDRr",
+        "contentDetails": {
+          "videoId": "7qSgRvYId4k",
+          "videoPublishedAt": "2026-05-27T06:06:11Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "rw6WhjM2XxYnDAQcUq_OoCZS__0",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLjVmTkdFYzFtOG53",
+        "contentDetails": {
+          "videoId": "5fNGEc1m8nw",
+          "videoPublishedAt": "2026-05-27T06:04:09Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "Bm5qCs84siLh_wA3QocDCIxhXZY",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLnZCbk1BVkREYmlV",
+        "contentDetails": {
+          "videoId": "vBnMAVDDbiU",
+          "videoPublishedAt": "2026-05-27T06:03:26Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "JqeQGRq-bGm2gEwGp_v_yIITy0o",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLm9KMTVyWFdxN2RV",
+        "contentDetails": {
+          "videoId": "oJ15rXWq7dU",
+          "videoPublishedAt": "2026-05-27T06:02:13Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "Ufb4BpcGHcOlMNE5ZKs8lYQGORY",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLjFhT1BYTDFScWJr",
+        "contentDetails": {
+          "videoId": "1aOPXL1Rqbk",
+          "videoPublishedAt": "2026-05-27T06:00:26Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "svLlRt-9B1xFtqcbnOCKIKov-R4",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLmlLX0hTT1JTcnFj",
+        "contentDetails": {
+          "videoId": "iK_HSORSrqc",
+          "videoPublishedAt": "2026-05-27T05:49:18Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "ZcfPRzeCUG2oqjsfcKQmHAN8N1o",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLlBfRnN2bDZYTXZv",
+        "contentDetails": {
+          "videoId": "P_Fsvl6XMvo",
+          "videoPublishedAt": "2026-05-27T05:48:20Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "DjX3zk25OUoEewwL0Ti0BVxfOAs",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLkZPaDhKMXp3WXFn",
+        "contentDetails": {
+          "videoId": "FOh8J1zwYqg",
+          "videoPublishedAt": "2026-05-27T05:47:36Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "g7_ZTyIih4lX21-ZEcduPxipPh4",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLi1MNG8zTkNuX0lv",
+        "contentDetails": {
+          "videoId": "-L4o3NCn_Io",
+          "videoPublishedAt": "2026-05-27T05:45:06Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "n8roFVuGOHcZ6oaG5y_TcoytrMQ",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLlRha1JDVVZmNXFv",
+        "contentDetails": {
+          "videoId": "TakRCUVf5qo",
+          "videoPublishedAt": "2026-05-27T05:19:09Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "_s10XxX-MfgbOZoxreoTFW5jBYk",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLlNOTnJ1b2lEREd3",
+        "contentDetails": {
+          "videoId": "SNNruoiDDGw",
+          "videoPublishedAt": "2026-05-27T05:18:01Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "ACs5_j0ggFRCFndYbMFR261uQ2E",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLlBqUTdTSHRNSGo0",
+        "contentDetails": {
+          "videoId": "PjQ7SHtMHj4",
+          "videoPublishedAt": "2026-05-27T05:17:11Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "t0Dya9IFZF3bOu5wwDAUeCDYY7Q",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLlg0N1lqR2x6Ylhv",
+        "contentDetails": {
+          "videoId": "X47YjGlzbXo",
+          "videoPublishedAt": "2026-05-27T05:15:07Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "zJsKMtmudtchnReL3lwNmQIDZts",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLjRGNWcwYTZaRjV3",
+        "contentDetails": {
+          "videoId": "4F5g0a6ZF5w",
+          "videoPublishedAt": "2026-05-27T05:04:00Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "_sYDTZLxzDqoIPevL-coWNB0kWk",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLjQzeGJjUkNHUVRJ",
+        "contentDetails": {
+          "videoId": "43xbcRCGQTI",
+          "videoPublishedAt": "2026-05-27T05:03:23Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "D5d85CnKJQPYPnVOJNHxeFXfgCE",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLl9RakpqamZyUXAw",
+        "contentDetails": {
+          "videoId": "_QjJjjfrQp0",
+          "videoPublishedAt": "2026-05-27T05:02:15Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "uArXkdSCTXzrFvTpV8xWY8zSvlU",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLndpbVMxT0V6RlBV",
+        "contentDetails": {
+          "videoId": "wimS1OEzFPU",
+          "videoPublishedAt": "2026-05-27T05:00:26Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "d-dn_P2W32MmeREvX_Fm2NwR3lA",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLjJsMTdSTi0zU3Zn",
+        "contentDetails": {
+          "videoId": "2l17RN-3Svg",
+          "videoPublishedAt": "2026-05-26T17:40:55Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "rr8Yoyzd7hXFLeXARFHJiS4hZpo",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLkdVZXFvMGFfUkVr",
+        "contentDetails": {
+          "videoId": "GUeqo0a_REk",
+          "videoPublishedAt": "2026-05-26T17:05:41Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "CB4GTFEZZXWWArRRD7puWnm-Bs8",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLjVPWjdMSm5aZ3VZ",
+        "contentDetails": {
+          "videoId": "5OZ7LJnZguY",
+          "videoPublishedAt": "2026-05-26T17:04:07Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "awb-zF_TIEj2sR-9j3fAfSZLmtI",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLmNjOWM3MVNtbm9j",
+        "contentDetails": {
+          "videoId": "cc9c71Smnoc",
+          "videoPublishedAt": "2026-05-26T17:03:20Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "F_2y09k4qxmNF-mXDQ_bA4Lm7yk",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLlpHc2ZBYU5zLXNj",
+        "contentDetails": {
+          "videoId": "ZGsfAaNs-sc",
+          "videoPublishedAt": "2026-05-26T17:02:23Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "QAbrgaNxXEeuQdWrmyW0SrAX6vc",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLjk0blBtYXhpZ2dR",
+        "contentDetails": {
+          "videoId": "94nPmaxiggQ",
+          "videoPublishedAt": "2026-05-26T17:00:40Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "q97F0H_n9UfT0VqrpLeG3e9ME6U",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLkljZDdSeU56eGtn",
+        "contentDetails": {
+          "videoId": "Icd7RyNzxkg",
+          "videoPublishedAt": "2026-05-26T16:59:55Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "923PFQUMY3gjw2WBaaWF8bEDF9o",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLjduaGVqdDZGcmxz",
+        "contentDetails": {
+          "videoId": "7nhejt6Frls",
+          "videoPublishedAt": "2026-05-26T16:58:27Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "uR1_9i5pmFvmMV4sVZWeNj5UOjk",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLlBIcjEyaG52Rmgw",
+        "contentDetails": {
+          "videoId": "PHr12hnvFh0",
+          "videoPublishedAt": "2026-05-26T16:57:40Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "GLmuhEHl0aiEkbgJFQJrjpzLg3I",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLklXQS15TmZhUy04",
+        "contentDetails": {
+          "videoId": "IWA-yNfaS-8",
+          "videoPublishedAt": "2026-05-26T16:57:01Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "SvwvAqpH04Eaots2MIozoX6JcAA",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLjJXWmtIU05kZTdR",
+        "contentDetails": {
+          "videoId": "2WZkHSNde7Q",
+          "videoPublishedAt": "2026-05-26T16:56:17Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "7lhBEgDimKw26i8L2fbkzNYqe20",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLnc3OVdTZ3l5OU1F",
+        "contentDetails": {
+          "videoId": "w79WSgyy9ME",
+          "videoPublishedAt": "2026-05-26T16:55:47Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "YAtjo0x40C6vKrwA9xJq7dATAyg",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLk1pLXp0TEszSFR3",
+        "contentDetails": {
+          "videoId": "Mi-ztLK3HTw",
+          "videoPublishedAt": "2026-05-26T16:54:16Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "1U081G607CUaljTsq9Bz3BD3tDc",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLmEweXZ0WjNYWGQw",
+        "contentDetails": {
+          "videoId": "a0yvtZ3XXd0",
+          "videoPublishedAt": "2026-05-26T16:53:22Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "-e1VwpHwkGPmTvsbRBnScNkg6TA",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLmNzM2VoYzVNZXRR",
+        "contentDetails": {
+          "videoId": "cs3ehc5MetQ",
+          "videoPublishedAt": "2026-05-26T16:52:23Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "a4wQLKwuZTepup3iMKUq2NNaHWQ",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLlg0T2xMNmd2MWRB",
+        "contentDetails": {
+          "videoId": "X4OlL6gv1dA",
+          "videoPublishedAt": "2026-05-26T16:51:41Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "PEt1Dcdi_6xWZRcY5_H25lAhXp4",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLkdUSUVsajVzQ3Vr",
+        "contentDetails": {
+          "videoId": "GTIElj5sCuk",
+          "videoPublishedAt": "2026-05-26T16:49:36Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "NHJQvJaURnsMwcda9O8HbZxOABE",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLk9QMmRPRTlZaEM0",
+        "contentDetails": {
+          "videoId": "OP2dOE9YhC4",
+          "videoPublishedAt": "2026-05-26T16:48:09Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "3zLjrwa2_zq5k61x_lHeqY2SDKE",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLjZVUkhzUTM1cG9z",
+        "contentDetails": {
+          "videoId": "6URHsQ35pos",
+          "videoPublishedAt": "2026-05-26T16:47:32Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "FvzKxtvkRQJRdB2PJ3xuiAETHUs",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLmktZFRmblRFNDEw",
+        "contentDetails": {
+          "videoId": "i-dTfnTE410",
+          "videoPublishedAt": "2026-05-26T16:46:45Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "07gaVvDD_DD1QJsLbiaWTBwU9as",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLkdOb05rUU1SaHJv",
+        "contentDetails": {
+          "videoId": "GNoNkQMRhro",
+          "videoPublishedAt": "2026-05-26T16:11:23Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "beDxZPvxzQTKnx3VIHxFeu70hoI",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLjVBRnFGWlRWMV9j",
+        "contentDetails": {
+          "videoId": "5AFqFZTV1_c",
+          "videoPublishedAt": "2026-05-26T15:14:27Z"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "inwdBEUyrb5dq-YQrA7UhgsQS5s",
+        "id": "VVVoMG42SzlLNVdyTVo4cGd3STVhaVpnLmpkUHNlTHVTNUNV",
+        "contentDetails": {
+          "videoId": "jdPseLuS5CU",
+          "videoPublishedAt": "2026-05-26T15:07:37Z"
+        }
+      }
+    ],
+    "pageInfo": {
+      "totalResults": 20000,
+      "resultsPerPage": 50
+    }
+  }
+}

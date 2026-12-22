@@ -1,0 +1,65 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@QazaqStandUp-IQ"
+    },
+    "requested_at": "2026-12-22T07:14:10Z",
+    "run_id": "20261222T071401Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "qavvEhj9nIiwuh_N4N_8s7fzAHs",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "XTp1H-bmpo3mVXDmA7_aID1ulZA",
+        "id": "UCqDWhlwyhPBf-XAqdGNtE4g",
+        "snippet": {
+          "title": "Qazaq Stand Up | INTELLIGENTNO QU",
+          "description": "Бұл - Қазақша Stand Up. Жаңа бастаманың көрермені болуға шақырамыз. Тіркел, ойыңды жаз және достарыңа жібер❤",
+          "customUrl": "@qazaqstandup-iq",
+          "publishedAt": "2018-06-20T11:52:06Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/hp1Q5swUWJxMp_1vs28ro9CIQYbIdh_Cm2sz6pUQphgzL0ZBRF5vtwb6Qzf42R45sLQ7ZnB7fQ=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/hp1Q5swUWJxMp_1vs28ro9CIQYbIdh_Cm2sz6pUQphgzL0ZBRF5vtwb6Qzf42R45sLQ7ZnB7fQ=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/hp1Q5swUWJxMp_1vs28ro9CIQYbIdh_Cm2sz6pUQphgzL0ZBRF5vtwb6Qzf42R45sLQ7ZnB7fQ=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "Qazaq Stand Up | INTELLIGENTNO QU",
+            "description": "Бұл - Қазақша Stand Up. Жаңа бастаманың көрермені болуға шақырамыз. Тіркел, ойыңды жаз және достарыңа жібер❤"
+          }
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUqDWhlwyhPBf-XAqdGNtE4g"
+          }
+        },
+        "statistics": {
+          "viewCount": "33053402",
+          "subscriberCount": "165000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "96"
+        }
+      }
+    ]
+  }
+}

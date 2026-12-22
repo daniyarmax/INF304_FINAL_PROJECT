@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@Rustem_Omarov"
+    },
+    "requested_at": "2026-12-22T07:14:22Z",
+    "run_id": "20261222T071401Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "V0KW-gp6f_cWZ02qsbdW_eZkq0Q",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "aYcqAwtL-K7jSGA8PXWv12v5Tak",
+        "id": "UCdDdiIB5mdTUoyrPncLOryA",
+        "snippet": {
+          "title": "Rustem Omarov ",
+          "description": "Это официальный YouTube-канал Salem Entertainment. Все права защищены.\nПубликация, копирование или распространение материалов канала без разрешения правообладателя запрещены.\n\nСериал «МОШЕННИКИ 2»  \nВо втором сезоне Дамир находится в Турции, где провернёт масштабную аферу с продажей турецкой недвижимости жителям стран СНГ.  Завершив свои дела за границей, он возвращается на родину и вновь собирает команду — вместе с которой проворачивает одну из самых крупных мошеннических схем в истории.\n",
+          "customUrl": "@rustem_omarov",
+          "publishedAt": "2025-09-05T10:23:58.514225Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/yu1z-A7cAMh4FO2UCBQwdzAnlIug78ntW6AFSRdCYRKYL957h_2LxWFLeRMhaaaXeyLdJdfDpw=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/yu1z-A7cAMh4FO2UCBQwdzAnlIug78ntW6AFSRdCYRKYL957h_2LxWFLeRMhaaaXeyLdJdfDpw=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/yu1z-A7cAMh4FO2UCBQwdzAnlIug78ntW6AFSRdCYRKYL957h_2LxWFLeRMhaaaXeyLdJdfDpw=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "Rustem Omarov ",
+            "description": "Это официальный YouTube-канал Salem Entertainment. Все права защищены.\nПубликация, копирование или распространение материалов канала без разрешения правообладателя запрещены.\n\nСериал «МОШЕННИКИ 2»  \nВо втором сезоне Дамир находится в Турции, где провернёт масштабную аферу с продажей турецкой недвижимости жителям стран СНГ.  Завершив свои дела за границей, он возвращается на родину и вновь собирает команду — вместе с которой проворачивает одну из самых крупных мошеннических схем в истории.\n"
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUdDdiIB5mdTUoyrPncLOryA"
+          }
+        },
+        "statistics": {
+          "viewCount": "120901560",
+          "subscriberCount": "336000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "710"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@qsport-kz"
+    },
+    "requested_at": "2026-12-22T07:14:04Z",
+    "run_id": "20261222T071401Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "JTxPmCCtvBuUH4WkqnOvTaCAEx8",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "vs8QoaWq0D_1c2aqconIpzZ_sDo",
+        "id": "UCxsb7pY0FzwFVl0E3UhOlZw",
+        "snippet": {
+          "title": "Qsport Qazaqstan",
+          "description": "Бұл арнада сіз ең жоғары деңгейдегі спорттық іс-шаралардың хабарлары мен халаттарын көре аласыз.\nЖіберіп алмау үшін жазылыңыз!\n\nTelegram: https://t.me/qsportqazaqstan\nInstagram: https://instagram.com/qsportqazaqstan\n",
+          "customUrl": "@qsport-kz",
+          "publishedAt": "2026-01-14T12:22:55.649975Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/cWPUiC_lcWn47guYW_SH1C9wQhfFRXGFWNWmRdItnlWqemNqAoXVKbfQxWch8T4aIYrkjsQByjc=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/cWPUiC_lcWn47guYW_SH1C9wQhfFRXGFWNWmRdItnlWqemNqAoXVKbfQxWch8T4aIYrkjsQByjc=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/cWPUiC_lcWn47guYW_SH1C9wQhfFRXGFWNWmRdItnlWqemNqAoXVKbfQxWch8T4aIYrkjsQByjc=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "Qsport Qazaqstan",
+            "description": "Бұл арнада сіз ең жоғары деңгейдегі спорттық іс-шаралардың хабарлары мен халаттарын көре аласыз.\nЖіберіп алмау үшін жазылыңыз!\n\nTelegram: https://t.me/qsportqazaqstan\nInstagram: https://instagram.com/qsportqazaqstan\n"
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUxsb7pY0FzwFVl0E3UhOlZw"
+          }
+        },
+        "statistics": {
+          "viewCount": "3995278",
+          "subscriberCount": "5990",
+          "hiddenSubscriberCount": false,
+          "videoCount": "147"
+        }
+      }
+    ]
+  }
+}

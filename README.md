@@ -26,9 +26,10 @@ data/interim/    intermediate files (channel resolution audit, collection window
 data/clean/      videos_clean, channels_clean, videos_with_holidays, snapshots_wide (CSV)
 database/        youtube.db (SQLite)
 analysis.ipynb   main notebook (runs top to bottom; visualisation, aggregation, modelling)
-reports/         report.pdf, slides.pdf, figures/ (9 charts produced by the notebook)
+reports/         slides.pptx/.pdf, report.pdf (16 pages incl. appendix), figures/ (9 charts produced by the notebook)
 docs/            documentation.md (detailed technical reference, start here for the code),
-                 methodology.md, requirements_checklist.md, data_dictionary.csv,
+                 report.md (source for reports/report.pdf), methodology.md,
+                 requirements_checklist.md, data_dictionary.csv,
                  cleaning_log.csv, wrangling_log.csv, defence_script.md
 tests/           offline unit tests (fixtures are test-only, never used as data)
 scripts/         build_data_dictionary.py, daily snapshot runner + macOS launchd job

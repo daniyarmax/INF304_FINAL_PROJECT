@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@DOPESOZ"
+    },
+    "requested_at": "2026-12-22T07:14:12Z",
+    "run_id": "20261222T071401Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "9gR7no5EkWDn7SRG9j91lkEyQ8U",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "WFECxmQsNT3VI4e9L290ijqx3JM",
+        "id": "UC1j180PyGW0MiHECUMCHzOA",
+        "snippet": {
+          "title": "DOPE SOZ",
+          "description": "Өткенді де, өзектіні де талқылайтын, атасымен әзілі жарасқан қазақ подкасы.\n\nКазахский подкаст о прошлом и настоящем,о важном и актуальном не без иронии.\n",
+          "customUrl": "@dopesoz",
+          "publishedAt": "2019-01-15T08:20:26Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/wGqZU-piYbAeiZ1iQ1645_x66josDA3xzARIbBZ-ibfGL8VYwQAgBBtYAQ4Dc63XzFBQf9XMng=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/wGqZU-piYbAeiZ1iQ1645_x66josDA3xzARIbBZ-ibfGL8VYwQAgBBtYAQ4Dc63XzFBQf9XMng=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/wGqZU-piYbAeiZ1iQ1645_x66josDA3xzARIbBZ-ibfGL8VYwQAgBBtYAQ4Dc63XzFBQf9XMng=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "DOPE SOZ",
+            "description": "Өткенді де, өзектіні де талқылайтын, атасымен әзілі жарасқан қазақ подкасы.\n\nКазахский подкаст о прошлом и настоящем,о важном и актуальном не без иронии.\n"
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UU1j180PyGW0MiHECUMCHzOA"
+          }
+        },
+        "statistics": {
+          "viewCount": "47125995",
+          "subscriberCount": "165000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "689"
+        }
+      }
+    ]
+  }
+}

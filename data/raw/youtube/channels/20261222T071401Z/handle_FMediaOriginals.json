@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@FMediaOriginals"
+    },
+    "requested_at": "2026-12-22T07:14:20Z",
+    "run_id": "20261222T071401Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "E8_0E_AnACikN9eMUeRaqMA-_JA",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "ACJTH2620oRtZFp6rTh5SaYBsMA",
+        "id": "UCgMG7RsBufo4JKFakDqTxvQ",
+        "snippet": {
+          "title": "Freedom Originals",
+          "description": "Жаңа Freedom Кино и ТВ онлайн-кинотеатры — ойын-сауық әлеміне жолдама💫\nБіздің арнада тек эксклюзивті жобалар: төл сериалдарымыз, қызықты бағдарламалар мен арнайы туындылар жинақталған.\n\n\n\nНовый онлайн-кинотеатр Freedom Кино и ТВ — твой портал в мир развлечений 💫\nНа этом канале — только оригинальные проекты: собственные сериалы, шоу и спецвыпуски.\n",
+          "customUrl": "@fmediaoriginals",
+          "publishedAt": "2025-01-16T07:02:45.865876Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/doSm6j2UPqLIRkFVyfjtdVScHOMVxXT3-IXYBmEfmwYK0xzVF5kZqST-Dq0j1QUbN5O4BDo9Bw=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/doSm6j2UPqLIRkFVyfjtdVScHOMVxXT3-IXYBmEfmwYK0xzVF5kZqST-Dq0j1QUbN5O4BDo9Bw=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/doSm6j2UPqLIRkFVyfjtdVScHOMVxXT3-IXYBmEfmwYK0xzVF5kZqST-Dq0j1QUbN5O4BDo9Bw=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "Freedom Originals",
+            "description": "Жаңа Freedom Кино и ТВ онлайн-кинотеатры — ойын-сауық әлеміне жолдама💫\nБіздің арнада тек эксклюзивті жобалар: төл сериалдарымыз, қызықты бағдарламалар мен арнайы туындылар жинақталған.\n\n\n\nНовый онлайн-кинотеатр Freedom Кино и ТВ — твой портал в мир развлечений 💫\nНа этом канале — только оригинальные проекты: собственные сериалы, шоу и спецвыпуски.\n"
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUgMG7RsBufo4JKFakDqTxvQ"
+          }
+        },
+        "statistics": {
+          "viewCount": "35218125",
+          "subscriberCount": "119000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "266"
+        }
+      }
+    ]
+  }
+}

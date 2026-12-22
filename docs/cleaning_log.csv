@@ -1,9 +1,9 @@
 step,description,rows_before,rows_affected,rows_after,notes
-types,parse published_at; add Asia/Almaty hour/weekday/date; cast counts to Int64,610,0,610,rows_affected = unparseable published_at (should be 0)
-missing,default_audio_language left as missing (not imputed): YouTube does not require uploaders to set it,610,131,610,informational only; no rows changed
-duplicates,"drop rows with no video_id/published_at, then drop duplicate video_id",610,0,610,
-text_pii,"redact e-mails/phone numbers, replace URLs with [url] in description",610,239,610,emails=98 phones=31 urls=239
-outliers,"flag (do not drop) views outside 1.5*IQR of log1p(views), per video_format",610,9,610,kept in the table; removing viral videos would bias the popularity question
-units,"add duration_minutes, engagement_rate, video_age_days",610,0,610,rows_affected = videos whose published_at is after their own collection time (should be 0)
-language,classify Kazakh/Russian/mixed/other/unknown from title+description (src.language_detection); written back to videos table,610,610,610,"{'russian': 291, 'kazakh': 280, 'mixed': 34, 'unknown': 3, 'other': 2}"
-channels,"cast subscriber/view/video counts to Int64; document missing country (kept, inclusion justified by kz_basis instead per methodology.md)",24,3,24,
+types,parse published_at; add Asia/Almaty hour/weekday/date; cast counts to Int64,871,0,871,rows_affected = unparseable published_at (should be 0)
+missing,default_audio_language left as missing (not imputed): YouTube does not require uploaders to set it,871,161,871,informational only; no rows changed
+duplicates,"drop rows with no video_id/published_at, then drop duplicate video_id",871,0,871,
+text_pii,"redact e-mails/phone numbers, replace URLs with [url] in description",871,377,871,emails=127 phones=60 urls=377
+outliers,"flag (do not drop) views outside 1.5*IQR of log1p(views), per video_format",871,5,871,kept in the table; removing viral videos would bias the popularity question
+units,"add duration_minutes, engagement_rate, video_age_days",871,0,871,rows_affected = videos whose published_at is after their own collection time (should be 0)
+language,classify Kazakh/Russian/mixed/other/unknown from title+description (src.language_detection); written back to videos table,871,871,871,"{'kazakh': 471, 'russian': 353, 'mixed': 39, 'unknown': 6, 'other': 2}"
+channels,"cast subscriber/view/video counts to Int64; document missing country (kept, inclusion justified by kz_basis instead per methodology.md)",34,4,34,

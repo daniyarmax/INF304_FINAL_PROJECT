@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@AlmatyCentralStandUpClub"
+    },
+    "requested_at": "2026-12-22T07:14:07Z",
+    "run_id": "20261222T071401Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "1O7LO_9VXEqZVqtoYLuQqda5o3w",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "e2_UgrEXa8IQtVL_sGZH45BFNGA",
+        "id": "UCCl8FqTJWraeiJe2BiR2eEw",
+        "snippet": {
+          "title": "Almaty Central Stand Up Club",
+          "description": "Приветствуем всех на канале алматинского стендап-клуба Almaty Central Stand Up Club! Здесь будут разные шоу от комиков клуба, подписывайтесь и поддерживайте нас ❤️",
+          "customUrl": "@almatycentralstandupclub",
+          "publishedAt": "2023-05-26T09:27:01.307159Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/YRizKG7n0vwBdmBoZUwqDdAeznV7EvqwWTQEteT9aoDgf9xkJa4xANAiyc08Zcl1oq2uLb-spA=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/YRizKG7n0vwBdmBoZUwqDdAeznV7EvqwWTQEteT9aoDgf9xkJa4xANAiyc08Zcl1oq2uLb-spA=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/YRizKG7n0vwBdmBoZUwqDdAeznV7EvqwWTQEteT9aoDgf9xkJa4xANAiyc08Zcl1oq2uLb-spA=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "Almaty Central Stand Up Club",
+            "description": "Приветствуем всех на канале алматинского стендап-клуба Almaty Central Stand Up Club! Здесь будут разные шоу от комиков клуба, подписывайтесь и поддерживайте нас ❤️"
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUCl8FqTJWraeiJe2BiR2eEw"
+          }
+        },
+        "statistics": {
+          "viewCount": "51866670",
+          "subscriberCount": "96800",
+          "hiddenSubscriberCount": false,
+          "videoCount": "1186"
+        }
+      }
+    ]
+  }
+}

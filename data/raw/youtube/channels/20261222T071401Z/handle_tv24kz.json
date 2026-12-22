@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@tv24kz"
+    },
+    "requested_at": "2026-12-22T07:14:31Z",
+    "run_id": "20261222T071401Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "GmGZhXEAvMwFBYsM58FCNokAwio",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "vjc_X_JihVQ3Z9RxBIuxKLan7P8",
+        "id": "UCnAFKvDuqBGkIfV8Vn0J_CQ",
+        "snippet": {
+          "title": "Телеканал 24kz",
+          "description": "Алғаш рет эфирге 2012 жылдың 1 қыркүйегінен бастап  «24 KZ» атауымен шыққан арна. 2016 жылдың 1 қыркүйегінде «Хабар 24» болып өзгертілді. 2023 жылдың 11 желтоқсанынан бастап арна «24 KZ» атауымен қайта шықты. Эфирінде 100% отандық өндірушілердің жобасы көрсетіледі, оның ішінде, ақпараттық-танымдық және сараптамалық бағдарламалар көп.\n\nКанал, который впервые с 1 сентября 2012 года транслировался под названием «24 KZ», 1 сентября 2016 года был \nизменен на «Хабар 24». С 11 декабря 2023 года канал перезапустился под названием «24 KZ». Канал, начавший новый сезон с новым названием, увеличил количество качественных экспертных программ. Традиционные рубрики канала включают экономику, спорт, международные обзоры и обзоры прессы, специальные авторские репортажи и многое другое. Контакты:+7 (7172) 757 545\n",
+          "customUrl": "@tv24kz",
+          "publishedAt": "2012-07-19T09:41:47Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/rvHgqDUalPeqKL0WTekqBHVTQgVKdJ8ANYYPenjxUVp5EemHGjY85Lb1bHcLJYr02N4pPnUJTg=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/rvHgqDUalPeqKL0WTekqBHVTQgVKdJ8ANYYPenjxUVp5EemHGjY85Lb1bHcLJYr02N4pPnUJTg=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/rvHgqDUalPeqKL0WTekqBHVTQgVKdJ8ANYYPenjxUVp5EemHGjY85Lb1bHcLJYr02N4pPnUJTg=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "Телеканал 24kz",
+            "description": "Алғаш рет эфирге 2012 жылдың 1 қыркүйегінен бастап  «24 KZ» атауымен шыққан арна. 2016 жылдың 1 қыркүйегінде «Хабар 24» болып өзгертілді. 2023 жылдың 11 желтоқсанынан бастап арна «24 KZ» атауымен қайта шықты. Эфирінде 100% отандық өндірушілердің жобасы көрсетіледі, оның ішінде, ақпараттық-танымдық және сараптамалық бағдарламалар көп.\n\nКанал, который впервые с 1 сентября 2012 года транслировался под названием «24 KZ», 1 сентября 2016 года был \nизменен на «Хабар 24». С 11 декабря 2023 года канал перезапустился под названием «24 KZ». Канал, начавший новый сезон с новым названием, увеличил количество качественных экспертных программ. Традиционные рубрики канала включают экономику, спорт, международные обзоры и обзоры прессы, специальные авторские репортажи и многое другое. Контакты:+7 (7172) 757 545\n"
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUnAFKvDuqBGkIfV8Vn0J_CQ"
+          }
+        },
+        "statistics": {
+          "viewCount": "1552599909",
+          "subscriberCount": "2260000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "558571"
+        }
+      }
+    ]
+  }
+}

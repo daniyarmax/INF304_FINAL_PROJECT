@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@merkul_standup"
+    },
+    "requested_at": "2026-12-22T07:14:09Z",
+    "run_id": "20261222T071401Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "meUUPt0mRUJSxhfO6Urm9_yo9qA",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "WjJ9CsDgIgLu5khjBGJif2VxAxs",
+        "id": "UCoW5frbB_QCYpd51TUMMIUQ",
+        "snippet": {
+          "title": "MERKUL",
+          "description": "ИМПРОВАЗАЦИЯ С ЗАЛОМ \nTALK ШОУ\nШОУ \"СЕАНС\"\n",
+          "customUrl": "@merkul_standup",
+          "publishedAt": "2010-09-17T18:33:36Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/6PEl8r6STCS7tJaESE5sqOgARXvP03_30KeTOGazsPvqLNUQBK9VhJzsNxPnFY95rQoLXGI4TA=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/6PEl8r6STCS7tJaESE5sqOgARXvP03_30KeTOGazsPvqLNUQBK9VhJzsNxPnFY95rQoLXGI4TA=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/6PEl8r6STCS7tJaESE5sqOgARXvP03_30KeTOGazsPvqLNUQBK9VhJzsNxPnFY95rQoLXGI4TA=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "MERKUL",
+            "description": "ИМПРОВАЗАЦИЯ С ЗАЛОМ \nTALK ШОУ\nШОУ \"СЕАНС\"\n"
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUoW5frbB_QCYpd51TUMMIUQ"
+          }
+        },
+        "statistics": {
+          "viewCount": "138358263",
+          "subscriberCount": "179000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "539"
+        }
+      }
+    ]
+  }
+}

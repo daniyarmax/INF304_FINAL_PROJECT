@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@birinshibol"
+    },
+    "requested_at": "2026-12-22T07:14:03Z",
+    "run_id": "20261222T071401Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "MIiTBWQen1bjcd8NG0VsUjIxpF4",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "qNwxWrDQC4UDchTKSnMSpSz5oNk",
+        "id": "UCxuuxu189B5ie1dxFaER2Cg",
+        "snippet": {
+          "title": "Бірінші бол",
+          "description": "Бірінші бол — мультиспорттық медиа-жоба. Біз подкаст және сұхбат форматындағы контент ұсына отырып, футбол, бокс, күрес және MMA жанкүйерлерінің басын қосамыз.\n\nСотрудничество: adv@btf-media.kz\nWhats App: +77064157062\n",
+          "customUrl": "@birinshibol",
+          "publishedAt": "2022-01-10T10:29:41.623891Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/IXdNnMdE7ykCumrptjyrjdVoeqcIr2fQwknossURUSWSerElws3v_jwJz4AVWi9gYqFbt4j1sA=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/IXdNnMdE7ykCumrptjyrjdVoeqcIr2fQwknossURUSWSerElws3v_jwJz4AVWi9gYqFbt4j1sA=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/IXdNnMdE7ykCumrptjyrjdVoeqcIr2fQwknossURUSWSerElws3v_jwJz4AVWi9gYqFbt4j1sA=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "Бірінші бол",
+            "description": "Бірінші бол — мультиспорттық медиа-жоба. Біз подкаст және сұхбат форматындағы контент ұсына отырып, футбол, бокс, күрес және MMA жанкүйерлерінің басын қосамыз.\n\nСотрудничество: adv@btf-media.kz\nWhats App: +77064157062\n"
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUxuuxu189B5ie1dxFaER2Cg"
+          }
+        },
+        "statistics": {
+          "viewCount": "13767547",
+          "subscriberCount": "307000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "739"
+        }
+      }
+    ]
+  }
+}

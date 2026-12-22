@@ -1,0 +1,65 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@izi_days"
+    },
+    "requested_at": "2026-12-22T07:14:28Z",
+    "run_id": "20261222T071401Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "iN9f8VOQgldscuA4K4CiYWcUcH0",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "n1Rwaa2Y56Mb5kj0RjGubngbeZM",
+        "id": "UCDAaZ2bqoy1gZ7M1dr7aRHw",
+        "snippet": {
+          "title": "IZI days",
+          "description": "IZI Days - шынайы әңгіме, өткір әзіл және өмірдің өзінен алынған оқиғалар.\n\nБұл арнада қарым-қатынас, махаббат, достық, отбасы, мансап, жеке шекара және қазіргі өмірдің бізді толғандыратын тақырыптары ашық талқыланады.\n\n«20-25 show» - қыздар өмірі, қарым-қатынас, мансап, достық және өзіңді табу туралы еркін әңгімелер. Мұнда тыйым салынған тақырып жоқ - тек шынайы пікір, жеке тәжірибе және ашық диалог.\n\nTÖRTEU - төрт құрбы, өткір әзіл және бүкпесіз әңгіме. Күнделікті өмірдегі таныс жағдайлар, күтпеген пікірлер және көп күлкі.\n\n«UIDE» - заманауи отбасы мен некенің шынайы бет-бейнесі туралы әңгіме. Махаббат, тұрмыс, қаржы, отбасындағы рөлдер, дағдарыс, жақындық пен түсіністік - бәрі ашық әрі сүзгісіз талқыланады.\n\nIZI Days - Сенің күнің. Сенің еркіндігің. Сенің шоуларың\n",
+          "customUrl": "@izi_days",
+          "publishedAt": "2025-10-01T12:49:44.054894Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/UrZFuCC8RTl6bxZ822Pdj4G4xXa3PfMXiogBlmVk-6aj7cEK0_exV5wXdJlFtLgM6AEAp6BRZQ=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/UrZFuCC8RTl6bxZ822Pdj4G4xXa3PfMXiogBlmVk-6aj7cEK0_exV5wXdJlFtLgM6AEAp6BRZQ=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/UrZFuCC8RTl6bxZ822Pdj4G4xXa3PfMXiogBlmVk-6aj7cEK0_exV5wXdJlFtLgM6AEAp6BRZQ=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "IZI days",
+            "description": "IZI Days - шынайы әңгіме, өткір әзіл және өмірдің өзінен алынған оқиғалар.\n\nБұл арнада қарым-қатынас, махаббат, достық, отбасы, мансап, жеке шекара және қазіргі өмірдің бізді толғандыратын тақырыптары ашық талқыланады.\n\n«20-25 show» - қыздар өмірі, қарым-қатынас, мансап, достық және өзіңді табу туралы еркін әңгімелер. Мұнда тыйым салынған тақырып жоқ - тек шынайы пікір, жеке тәжірибе және ашық диалог.\n\nTÖRTEU - төрт құрбы, өткір әзіл және бүкпесіз әңгіме. Күнделікті өмірдегі таныс жағдайлар, күтпеген пікірлер және көп күлкі.\n\n«UIDE» - заманауи отбасы мен некенің шынайы бет-бейнесі туралы әңгіме. Махаббат, тұрмыс, қаржы, отбасындағы рөлдер, дағдарыс, жақындық пен түсіністік - бәрі ашық әрі сүзгісіз талқыланады.\n\nIZI Days - Сенің күнің. Сенің еркіндігің. Сенің шоуларың\n"
+          }
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUDAaZ2bqoy1gZ7M1dr7aRHw"
+          }
+        },
+        "statistics": {
+          "viewCount": "11527054",
+          "subscriberCount": "39300",
+          "hiddenSubscriberCount": false,
+          "videoCount": "58"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "_request": {
+    "endpoint": "channels",
+    "params": {
+      "part": "snippet,statistics,contentDetails",
+      "forHandle": "@QazaqstanTV"
+    },
+    "requested_at": "2026-12-22T07:14:32Z",
+    "run_id": "20261222T071401Z"
+  },
+  "response": {
+    "kind": "youtube#channelListResponse",
+    "etag": "gM1hOiPo8T3W5KLw9tPu9ZXmBLk",
+    "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 5
+    },
+    "items": [
+      {
+        "kind": "youtube#channel",
+        "etag": "e3t1TNa6ZIScAnAn6eesdpkkYrg",
+        "id": "UCg7YNHS1ld_LBCupWa1I_AQ",
+        "snippet": {
+          "title": "Qazaqstan TV / Қазақстан Ұлттық Арнасы",
+          "description": "Қазақстанның ұлттық телевизиялық каналы / \"Qazaqstan\" телеарнасы / Қазақстан ТВ / Қазақстан  TV / Казахстан ТВ)\nQazaqstan TV – қазақстандық Youtube-тың жетекші телеарнасы. Әзіл, музыка, ойын-сауық, телехикаялар мен қазақстандық шоу – жазылыңыз, достарыңызбен бөлісіңіз! Біздің @qazaqstantv Instagram-аккаунтында байқауларға қатысып, бағалы сыйлықтар ұтып алыңыз! \n\nhttps://t.me/qazaqstantv\n\nНациональный телевизионный канал Казахстана / телеканал \"Qazaqstan\" / \"Qazaqstan\" телеарнасы (телеканал Казакстан/ телеканал Казахстан/ Казакстан арна /Казахстан ТВ / Қазақстан ТВ / Қазақстан  TV / Казахстан)\nQazaqstan TV - ведущий телеканал казахстанского Youtube. Юмор, музыка, развлечения, сериалы и шоу Казахстана - подписывайтесь и делитесь с друзьями! Участвуйте в конкурсах в нашем Instagram-аккаунте @qazaqstantv и выигрывайте  ценные призы!\n",
+          "customUrl": "@qazaqstantv",
+          "publishedAt": "2010-07-01T09:27:07Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://yt3.ggpht.com/QMPU8fXRXMnXWsHh3d4BUZNIWtFHIvWYzvobpGVwFVZ4DM304Yp-HFht_pvp8LZe4tZUuxn1Sg=s88-c-k-c0x00ffffff-no-rj",
+              "width": 88,
+              "height": 88
+            },
+            "medium": {
+              "url": "https://yt3.ggpht.com/QMPU8fXRXMnXWsHh3d4BUZNIWtFHIvWYzvobpGVwFVZ4DM304Yp-HFht_pvp8LZe4tZUuxn1Sg=s240-c-k-c0x00ffffff-no-rj",
+              "width": 240,
+              "height": 240
+            },
+            "high": {
+              "url": "https://yt3.ggpht.com/QMPU8fXRXMnXWsHh3d4BUZNIWtFHIvWYzvobpGVwFVZ4DM304Yp-HFht_pvp8LZe4tZUuxn1Sg=s800-c-k-c0x00ffffff-no-rj",
+              "width": 800,
+              "height": 800
+            }
+          },
+          "localized": {
+            "title": "Qazaqstan TV / Қазақстан Ұлттық Арнасы",
+            "description": "Қазақстанның ұлттық телевизиялық каналы / \"Qazaqstan\" телеарнасы / Қазақстан ТВ / Қазақстан  TV / Казахстан ТВ)\nQazaqstan TV – қазақстандық Youtube-тың жетекші телеарнасы. Әзіл, музыка, ойын-сауық, телехикаялар мен қазақстандық шоу – жазылыңыз, достарыңызбен бөлісіңіз! Біздің @qazaqstantv Instagram-аккаунтында байқауларға қатысып, бағалы сыйлықтар ұтып алыңыз! \n\nhttps://t.me/qazaqstantv\n\nНациональный телевизионный канал Казахстана / телеканал \"Qazaqstan\" / \"Qazaqstan\" телеарнасы (телеканал Казакстан/ телеканал Казахстан/ Казакстан арна /Казахстан ТВ / Қазақстан ТВ / Қазақстан  TV / Казахстан)\nQazaqstan TV - ведущий телеканал казахстанского Youtube. Юмор, музыка, развлечения, сериалы и шоу Казахстана - подписывайтесь и делитесь с друзьями! Участвуйте в конкурсах в нашем Instagram-аккаунте @qazaqstantv и выигрывайте  ценные призы!\n"
+          },
+          "country": "KZ"
+        },
+        "contentDetails": {
+          "relatedPlaylists": {
+            "likes": "",
+            "uploads": "UUg7YNHS1ld_LBCupWa1I_AQ"
+          }
+        },
+        "statistics": {
+          "viewCount": "1818718077",
+          "subscriberCount": "3770000",
+          "hiddenSubscriberCount": false,
+          "videoCount": "91693"
+        }
+      }
+    ]
+  }
+}
